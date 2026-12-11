@@ -1,0 +1,45 @@
+{
+  "scannerCameraModeIdCard": "ID karta",
+  "scannerCameraModeDocument": "Hujjat",
+  "scannerCameraModeBook": "Kitob",
+  "scannerCameraModeText": "Matn",
+  "scannerCameraHintFind": "Hujjatni kadrga joylang",
+  "scannerCameraHintHold": "Qimirlatmang…",
+  "scannerCameraHintIdFront": "ID kartaning old tomoni",
+  "scannerCameraHintIdBack": "Endi orqa tomonini oling",
+  "scannerCameraHintBook": "Kitob o'rtasini chiziqqa to'g'rilang",
+  "scannerCameraHintText": "Matnni kadrga joylang",
+  "scannerCameraFlashOff": "Chiroq o'chiq",
+  "scannerCameraFlashAuto": "Chiroq avtomatik",
+  "scannerCameraFlashOn": "Chiroq yoqiq",
+  "scannerCameraHd": "Yuqori sifat",
+  "scannerCameraSettings": "Kamera sozlamalari",
+  "scannerCameraSettingsLead": "Suratga olishni o'zingizga moslang.",
+  "scannerCameraAuto": "Avtomatik suratga olish",
+  "scannerCameraAutoNote": "Hujjat qimirlamay tursa, o'zi suratga oladi",
+  "scannerCameraGrid": "To'r chiziqlari",
+  "scannerCameraGridNote": "Hujjatni tekis olishga yordam beradi",
+  "scannerCameraShoot": "Suratga olish",
+  "scannerCameraGallery": "Galereya",
+  "scannerCameraSingle": "Bitta",
+  "scannerCameraBatch": "Ko'p",
+  "scannerCameraDone": "Tayyor",
+  "scannerCameraFinish": "{count} ta sahifa olindi. Tugatish",
+  "@scannerCameraFinish": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerCameraProcessing": "Hujjat tayyorlanmoqda",
+  "scannerCameraDiscardTitle": "Olingan sahifalar o'chirilsinmi?",
+  "scannerCameraDiscardLead": "Kamera yopilsa, olingan sahifalar saqlanmaydi.",
+  "scannerCameraDiscardConfirm": "O'chirib, yopish",
+  "scannerCameraDiscardCancel": "Davom etish",
+  "scannerCameraTipTitle": "Namuna bilan sinab ko'ring",
+  "scannerCameraTipText": "Hujjat yo'qmi? Namuna faylni skanerlab ko'ring",
+  "scannerCameraTipSkip": "O'tkazib yuborish",
+  "scannerCameraTipNext": "Keyingi qadam",
+  "scannerCameraTipImage": "Stol ustidagi namuna hujjat"
+}

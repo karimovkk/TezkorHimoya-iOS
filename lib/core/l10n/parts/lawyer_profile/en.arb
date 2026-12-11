@@ -1,0 +1,10 @@
+{
+  "lawyerProfileNew": "New",
+  "lawyerProfileAreas": "Practice areas",
+  "lawyerProfilePlace": "Location",
+  "lawyerProfileLanguages": "Languages",
+  "lawyerProfileOrganization": "Organization",
+  "lawyerProfileVerifiedText": "Passed a 4-step check",
+  "lawyerProfileFactA11y": "{label}: {value}",
+  "lawyerProfileRatingA11y": "Rating {rating}, {reviews}"
+}

@@ -1,0 +1,10 @@
+{
+  "activityJournalTitle": "Журнал действий",
+  "activityJournalLead": "Каждое действие в аккаунте: кто, когда, с какого устройства и что изменилось.",
+  "activityJournalExport": "Скачать Excel",
+  "activityJournalEmpty": "Записей пока нет",
+  "activityJournalMore": "Показать ещё",
+  "activityHistoryTitle": "История",
+  "activityHistoryOpen": "История",
+  "activityHistoryAll": "Полная история"
+}

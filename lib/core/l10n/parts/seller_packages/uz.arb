@@ -1,0 +1,58 @@
+{
+  "@@locale": "uz",
+  "sellerPackagesTitle": "Xizmat paketlari",
+  "sellerPackagesLead": "Paket narxi va tarkibini Tezkor Himoya belgilaydi. Siz qaysi tarifni bajarishingizni tanlaysiz.",
+  "sellerPackagesStateActive": "Faol",
+  "sellerPackagesStatePaused": "To'xtatilgan",
+  "sellerPackagesStateAvailable": "Yoqilmagan",
+  "sellerPackagesStateBlocked": "Mos emas",
+  "sellerPackagesTierBasic": "Basic",
+  "sellerPackagesTierStandard": "Standard",
+  "sellerPackagesTierPremium": "Tezkor Himoya Mutaxassisi",
+  "sellerPackagesExtendedOk": "Kengaytirilgan tekshiruvdan o'tgansiz",
+  "sellerPackagesExtendedNeeded": "Bu tarif uchun kengaytirilgan tekshiruv kerak",
+  "sellerPackagesNotEligible": "Hozircha bu tarifni yoqib bo'lmaydi",
+  "sellerPackagesMissingServices": "{count, plural, other{Paketdagi {count} ta xizmat sizda yoqilmagan. Avval ularni yoqing.}}",
+  "@sellerPackagesMissingServices": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerPackagesReasonExtended": "Tezkor Himoya kengaytirilgan tekshiruvidan o'tish kerak",
+  "sellerPackagesReasonBase": "Profilingiz hali tasdiqlanmagan",
+  "sellerPackagesReasonServices": "Paketga kiruvchi xizmatlar sizda yoqilmagan",
+  "sellerPackagesReasonTier": "Darajangiz bu tarifga mos emas",
+  "sellerPackagesReasonProfile": "Sotuvchi profilingiz to'ldirilmagan",
+  "sellerPackagesEnable": "Yoqish",
+  "sellerPackagesDisable": "To'xtatish",
+  "sellerPackagesActivate": "Qayta yoqish",
+  "sellerPackagesToastEnable": "Paket yoqildi. Endi mijozlar sizni tanlay oladi",
+  "sellerPackagesToastActive": "Paket qayta yoqildi",
+  "sellerPackagesToastDisabled": "Paket to'xtatildi. Yangi buyurtmalar kelmaydi",
+  "sellerPackagesTierTitle": "Tarif shartlari bajarilmadi",
+  "sellerPackagesTierToast": "Tarifni yoqib bo'lmadi. Sabablari kartada yozilgan.",
+  "sellerPackagesTierRuleUntitled": "Tarif sharti",
+  "sellerPackagesTierNoReason": "Bu shart bajarilmagan.",
+  "sellerPackagesTierHint": "Barcha shartlar bir vaqtda bajarilishi kerak. Profilingizni yangilagach, qayta urinib ko'ring.",
+  "sellerPackagesActionFailed": "Amal bajarilmadi. Qayta urinib ko'ring.",
+  "sellerPackagesLocked": "Paketlarni faqat tasdiqlangan advokat va yuristlar yoqa oladi.",
+  "sellerPackagesLoadFailed": "Paketlar yuklanmadi.",
+  "sellerPackagesIncluded": "Tarkibida",
+  "sellerPackagesSummary": "{total} tarifdan {active} tasi yoqilgan",
+  "sellerPackagesNoneActive": "Hech qaysi tarif yoqilmagan",
+  "sellerPackagesContents": "Tarkibi",
+  "sellerPackagesWhy": "Nega?",
+  "sellerPackagesLockedShort": "Hozircha yoqib bo'lmaydi",
+  "@sellerPackagesSummary": {
+    "placeholders": {
+      "active": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

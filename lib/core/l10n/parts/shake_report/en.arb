@@ -1,0 +1,8 @@
+{
+  "shakeReportTitle": "Found a bug?",
+  "shakeReportLead": "We took a screenshot. Mark the problem on it and tell us about it.",
+  "shakeReportWrite": "Report the bug",
+  "shakeReportMark": "Mark on screenshot",
+  "shakeReportMarked": "Marked",
+  "shakeReportHint": "This window opens when you shake the phone. You can turn it off in Settings."
+}

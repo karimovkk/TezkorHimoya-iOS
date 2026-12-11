@@ -1,0 +1,357 @@
+{
+  "orderMoneyPriceTitle": "Narx tarkibi",
+  "orderMoneyPartBase": "Xizmatning asosiy narxi",
+  "orderMoneyPartOption": "Tanlangan qo'shimcha",
+  "orderMoneyPartDiscount": "Chegirma",
+  "orderMoneyPartOther": "Boshqa qism",
+  "orderMoneyBase": "Asosiy narx",
+  "orderMoneyOptions": "Mijoz tanlagan qo'shimchalar",
+  "orderMoneyFactors": "Narx chegarasini belgilagan omillar",
+  "orderMoneyModRegion": "Hudud",
+  "orderMoneyModExperience": "Tajriba",
+  "orderMoneyModExperienceRange": "Tajriba {min}–{max} yil",
+  "@orderMoneyModExperienceRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "orderMoneyModExperienceFrom": "Tajriba {min}+ yil",
+  "@orderMoneyModExperienceFrom": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "orderMoneyModExperienceYears": "Tajriba {n} yil",
+  "@orderMoneyModExperienceYears": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "orderMoneyModSellerPremium": "Yuqori natijalar",
+  "orderMoneyModClientRating": "Yuqori reyting",
+  "orderMoneyModSector": "Soha tajribasi",
+  "orderMoneyModReferral": "Taklif chegirmasi",
+  "orderMoneyModDiscount": "Chegirma",
+  "orderMoneyModOther": "Qo'shimcha omil",
+  "orderMoneyRange": "Ruxsat etilgan oraliq",
+  "orderMoneySelected": "Siz belgilagan narx",
+  "orderMoneyFinal": "Yakuniy narx",
+  "orderMoneyCapped": "Narx ruxsat etilgan yuqori chegaraga tushirilgan.",
+  "orderMoneyHistorical": "Eski buyurtma. Narx o'sha paytdagi qoidalar bo'yicha qayd etilgan.",
+  "orderMoneyYours": "Sizga tegishli qism",
+  "orderMoneyCommission": "Tezkor Himoya komissiyasi",
+  "orderMoneyCommissionPct": "Tezkor Himoya komissiyasi · {percent}%",
+  "@orderMoneyCommissionPct": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyNet": "Sizga tushadi",
+  "orderMoneyNetShort": "sizga {amount}",
+  "@orderMoneyNetShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyPayments": "Mijoz to'lovlari",
+  "orderMoneyPayment": "To'lov",
+  "orderMoneyPaySupplemental": "Qo'shimcha to'lov",
+  "orderMoneyPayPaid": "To'langan",
+  "orderMoneyPayPending": "Kutilmoqda",
+  "orderMoneyPayFailed": "Amalga oshmadi",
+  "orderMoneyPayCancelled": "Bekor qilingan",
+  "orderMoneyPayRefunded": "Qaytarilgan",
+  "orderMoneyPayPartlyRefunded": "Qisman qaytarildi",
+  "orderMoneyPayExpired": "Muddati o'tgan",
+  "orderMoneySettlement": "Hisob-kitob",
+  "orderMoneySettlePending": "Kutilmoqda",
+  "orderMoneySettleHeld": "Ushlab turilgan",
+  "orderMoneySettleComplaintHold": "Shikoyat sababli ushlab turilgan",
+  "orderMoneySettleReworkHold": "Qayta bajarish tugaguncha ushlab turiladi",
+  "orderMoneySettleRefundRequired": "Mijozga qaytariladi",
+  "orderMoneySettleReady": "Chiqarishga tayyor",
+  "orderMoneySettleReleased": "O'tkazishga tayyor",
+  "orderMoneySettleSettled": "O'tkazilgan",
+  "orderMoneySettleRefunded": "Mijozga qaytarilgan",
+  "orderMoneyPayoutsTitle": "Sizning to'lovlaringiz",
+  "orderMoneyStageAccept": "Qabul qilinganda",
+  "orderMoneyStageChecklist": "Birinchi bosqich",
+  "orderMoneyStageCompletion": "Yakuniy to'lov",
+  "orderMoneyStageOther": "Boshqa bosqich",
+  "orderMoneyStagePct": "{stage} · {percent}%",
+  "@orderMoneyStagePct": {
+    "placeholders": {
+      "stage": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyWhenAccept": "Buyurtmani qabul qilganingiz uchun",
+  "orderMoneyWhenChecklist": "Birinchi bosqich bandlari bajarilganda",
+  "orderMoneyWhenCompletion": "Ish yakunlanib, 15 daqiqalik baholash oynasi yopilgach",
+  "orderMoneyStatusDue": "To'lanadi",
+  "orderMoneyStatusProcessing": "O'tkazilmoqda",
+  "orderMoneyStatusFailed": "O'tkazishda muammo bor, uni operator hal qiladi",
+  "orderMoneyStatusRecovery": "Qaytarish jarayonida",
+  "orderMoneyStatusReview": "Tekshirilmoqda",
+  "orderMoneyStatusHeld": "Ushlab turilgan",
+  "orderMoneyStatusPaid": "To'langan",
+  "orderMoneyStatusPaidAt": "To'landi · {date}",
+  "@orderMoneyStatusPaidAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyStatusOther": "Kutilmoqda",
+  "orderMoneyPlanned": "Rejalashtirilgan",
+  "orderMoneyPlanWaiting": "Shart bajarilishi kutilmoqda",
+  "orderMoneyPlanManual": "Avtomatik ishga tushmaydi",
+  "orderMoneyPlanHeld": "Ushlab turilgan",
+  "orderMoneyManualNote": "Bu buyurtmaning nazorat ro'yxatida birinchi bosqich bandlari yo'q. Shuning uchun birinchi bosqich to'lovi avtomatik ishga tushmaydi.",
+  "orderMoneyNoPlan": "Bu buyurtmada to'lov rejasi yozilmagan. Faqat yaratilgan to'lovlar ko'rsatilmoqda.",
+  "orderMoneyHeldWindow": "Mijoz 15 daqiqa ichida baholashi yoki shikoyat qilishi mumkin. Yakuniy to'lov shu vaqt o'tgach chiqariladi.",
+  "orderMoneyHeldComplaint": "Mijoz shikoyati ko'rib chiqilmoqda. Yakuniy to'lov hal bo'lguncha ushlab turiladi.",
+  "orderMoneyHeldRework": "Ish qayta bajarilmoqda. Yakuniy to'lov tuzatish tugaguncha ushlab turiladi.",
+  "orderMoneyReleaseAfter": "Taxminan {date} dan keyin",
+  "@orderMoneyReleaseAfter": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyLoadError": "To'lovlarni yuklab bo'lmadi",
+  "orderMoneyGroupFirst": "Birinchi bosqich · {percent}%",
+  "@orderMoneyGroupFirst": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyGroupFinal": "Yakuniy · {percent}%",
+  "@orderMoneyGroupFinal": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyGroupFirstLead": "Har bir band bajarilgach yoki sabab bilan o'tkazilgach, to'lov hisobingizga o'tkaziladi.",
+  "orderMoneyGroupFinalLead": "Ishni topshirishdan oldin bajariladigan yakuniy bandlar.",
+  "orderMoneyGroupSkipped": "{n} tasi sabab bilan o'tkazildi",
+  "@orderMoneyGroupSkipped": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "orderMoneyGroupTodo": "Yana {n} ta bandni bajaring, shunda {share} darhol hisobingizga o'tkaziladi.",
+  "@orderMoneyGroupTodo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyGroupFinalWhen": "{share} buyurtma yakunlanib, mijozning 15 daqiqalik baholash oynasi yopilgach to'lanadi.",
+  "@orderMoneyGroupFinalWhen": {
+    "placeholders": {
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyGroupUnstaged": "{n} ta bandga to'lov bosqichi belgilanmagan. Ular yakuniy bosqichda hisoblanadi.",
+  "@orderMoneyGroupUnstaged": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "orderMoneyBadgeOpenFirst": "Bajarilmoqda",
+  "orderMoneyBadgeOpenFinal": "Yakunlangandan keyin",
+  "orderMoneyBadgeRecording": "Bosqich bajarildi",
+  "orderMoneyBadgeSending": "O'tkazilmoqda",
+  "orderMoneyBadgePaid": "Hisobingizda",
+  "orderMoneyBadgeIssue": "Kechikmoqda",
+  "orderMoneyBadgeHeld": "Ushlab turilgan",
+  "orderMoneyShare": "{percent}%",
+  "@orderMoneyShare": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyShareWith": "{percent}% ({amount})",
+  "@orderMoneyShareWith": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyCheerStageDone": "{percent}% bosqichi bajarildi",
+  "@orderMoneyCheerStageDone": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyCheerFinalDone": "Yakuniy bosqich bajarildi",
+  "orderMoneyCheerSending": "{share} hisobingizga yuborilmoqda",
+  "@orderMoneyCheerSending": {
+    "placeholders": {
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyCheerPaid": "{share} hisobingizga o'tkazildi",
+  "@orderMoneyCheerPaid": {
+    "placeholders": {
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyCheerFinalIssue": "Yakuniy to'lov kechikmoqda",
+  "orderMoneyCheerFinalHeld": "Yakuniy to'lov ushlab turilgan",
+  "orderMoneyCheerRecordingText": "To'lov Tezkor Himoya tomonidan qayd etilishi bilan shu yerda ko'rinadi.",
+  "orderMoneyCheerSendingText": "Bosqich bajarildi. Pul tushishi bilan bu yerda «Hisobingizda» deb yoziladi.",
+  "orderMoneyCheerPaidText": "Ajoyib ish! Pul allaqachon hisobingizda.",
+  "orderMoneyCheerIssueText": "To'lovni o'tkazishda muammo chiqdi. Tezkor Himoya operatori uni hal qilmoqda.",
+  "orderMoneyCheerHeldText": "To'lov hozircha ushlab turilgan. Holati shu yerda yangilanadi.",
+  "orderMoneyCheerFinalSendingText": "Buyurtma yakunlandi va 15 daqiqalik oyna yopildi.",
+  "orderMoneyCheerFinalPaidText": "Bu buyurtma bo'yicha barcha to'lovlar yakunlandi.",
+  "orderMoneyCheerFinalHeldText": "Sababi «Sizning to'lovlaringiz» bo'limida ko'rsatilgan.",
+  "orderMoneySectionTitle": "{title} · {percent}%",
+  "@orderMoneySectionTitle": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionUntitled": "Bo'lim",
+  "orderMoneySectionLoose": "Boshqa bandlar",
+  "orderMoneySectionTodo": "Yana {n} ta bandni bajaring, shunda {share} o'tkazishga yuboriladi.",
+  "@orderMoneySectionTodo": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionWhenDone": "{share} bo'lim bandlari bajarilishi bilan o'tkaziladi.",
+  "@orderMoneySectionWhenDone": {
+    "placeholders": {
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionWhenDelayed": "{share} xizmat yakunlangach, 15 daqiqadan keyin o'tkaziladi.",
+  "@orderMoneySectionWhenDelayed": {
+    "placeholders": {
+      "share": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionOpen": "Bajarilmoqda",
+  "orderMoneySectionSending": "O'tkazishga tayyor",
+  "orderMoneySectionReleased": "O'tkazishga yuborildi",
+  "orderMoneySectionReleasedAt": "O'tkazishga yuborildi · {date}",
+  "@orderMoneySectionReleasedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionHeld": "Shikoyat ko'rib chiqilguncha ushlab turiladi",
+  "orderMoneySectionCancelled": "Bekor qilindi",
+  "orderMoneySectionToast": "«{title}» yakunlandi: {amount} hisobingizga o'tkazishga yuborildi.",
+  "@orderMoneySectionToast": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneySectionToastPlain": "Bo'lim yakunlandi: {amount} hisobingizga o'tkazishga yuborildi.",
+  "@orderMoneySectionToastPlain": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyLedgerGross": "Jami {gross} · komissiya −{commission}",
+  "@orderMoneyLedgerGross": {
+    "placeholders": {
+      "gross": {
+        "type": "String"
+      },
+      "commission": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyPlanTitle": "To'lov rejasi",
+  "orderMoneyPlanLead": "Mijoz to'lagan pul sizga bosqichma-bosqich o'tkaziladi.",
+  "orderMoneyPlanAccept": "Qabul qilinganda",
+  "orderMoneyPlanAcceptWhen": "Buyurtmani qabul qilishingiz bilan o'tkaziladi.",
+  "orderMoneyPlanSectionWhen": "Bo'lim bandlari bajarilishi bilan o'tkaziladi.",
+  "orderMoneyPlanDelayedWhen": "Xizmat yakunlangach, 15 daqiqadan keyin o'tkaziladi.",
+  "orderMoneyPlanExample": "Misol: {price} narxda, komissiya {percent}%.",
+  "@orderMoneyPlanExample": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "orderMoneyPlanOpen": "To'lov rejasi"
+}

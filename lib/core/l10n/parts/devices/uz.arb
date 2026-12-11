@@ -1,0 +1,62 @@
+{
+  "devicesAppVersion": "Ilova {version}",
+  "@devicesAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "devicesRename": "Nomini o'zgartirish",
+  "devicesSignOut": "Hisobdan chiqarish",
+  "devicesSignOutSelf": "Shu qurilmadan chiqish",
+  "devicesSignOutSelfTitle": "Shu qurilmadan chiqasizmi?",
+  "devicesNotMe": "Bu men emasman",
+  "devicesNotMeHint": "Qurilma chiqariladi, keyin parolni yangilaysiz",
+  "devicesNotMeTitle": "Bu qurilma sizniki emasmi?",
+  "devicesNotMeText": "Qurilma hisobingizdan darhol chiqariladi. Keyin parolni yangilang. Shunda u qayta kira olmaydi.",
+  "devicesNotMeDone": "Qurilma chiqarildi. Endi parolni yangilang.",
+  "devicesNotMeCurrent": "Bu siz foydalanayotgan qurilma. Undan chiqish uchun «Shu qurilmadan chiqish»ni tanlang.",
+  "devicesRenameTitle": "Qurilma nomi",
+  "devicesRenameLead": "Qurilmaga o'zingiz taniydigan nom bering.",
+  "devicesRenameLabel": "Nomi",
+  "devicesRenameHelper": "Bo'sh qoldirsangiz, avtomatik nom qaytadi.",
+  "devicesPwTitle": "Parolni o'zgartirish",
+  "devicesPwLead": "Avval joriy parolni, keyin yangisini kiriting.",
+  "devicesPwStepPassword": "Parol",
+  "devicesPwStepCode": "Kod",
+  "devicesPwCurrent": "Joriy parol",
+  "devicesPwNew": "Yangi parol",
+  "devicesPwRepeat": "Yangi parolni takrorlang",
+  "devicesPwSignOutOthers": "Boshqa qurilmalar",
+  "devicesPwSignOutOthersHint": "Ular hisobdan chiqariladi",
+  "devicesPwShow": "Parolni ko'rsatish",
+  "devicesPwHide": "Parolni yashirish",
+  "devicesPwSame": "Yangi parol joriy paroldan farq qilsin",
+  "devicesPwCurrentInvalid": "Joriy parol noto'g'ri",
+  "devicesPwSave": "Parolni yangilash",
+  "devicesPwDone": "Parol yangilandi",
+  "devicesPwDoneOthers": "Parol yangilandi. Boshqa qurilmalar chiqarildi: {count} ta.",
+  "@devicesPwDoneOthers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "devicesStepUpTotp": "Authenticator ilovasidagi 6 xonali kodni kiriting.",
+  "devicesStepUpSent": "Kod {method} orqali yuborildi. Uni kiritgach, parol yangilanadi.",
+  "@devicesStepUpSent": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "devicesStepUpSentPlain": "Kod yuborildi. Uni kiritgach, parol yangilanadi.",
+  "devicesStepUpInvalid": "Kod noto'g'ri. Qayta tekshiring.",
+  "devicesTypePhone": "Telefon",
+  "devicesTypeTablet": "Planshet",
+  "devicesTypeDesktop": "Kompyuter",
+  "devicesActiveNow": "Hozir faol"
+}

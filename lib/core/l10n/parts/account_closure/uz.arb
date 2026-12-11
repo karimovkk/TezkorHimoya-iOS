@@ -1,0 +1,95 @@
+{
+  "accountClosureSheetTitle": "Hisobingizni o'chirmoqchimisiz?",
+  "accountClosureSheetLead": "Hisobingiz ma'lumotlari {days} kun ichida to'liq o'chiriladi. Shu vaqt ichida o'chirishni bekor qilib, hisobingizni tiklashingiz mumkin.",
+  "@accountClosureSheetLead": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "accountClosureRemoved": "Ism, telefon raqami, chatlardagi xabarlar va fayllar o'chiriladi.",
+  "accountClosureKept": "To'lov va buyurtma yozuvlari qonun talabiga ko'ra saqlanadi.",
+  "accountClosureActive": "Faol buyurtma, obuna yoki to'lov bo'lsa, avval ular yakunlanishi kerak.",
+  "accountClosureSignOutNote": "So'rovdan keyin hisobdan chiqasiz. Bekor qilish uchun hisobingizga qayta kiring.",
+  "accountClosureAfterDeadline": "Muddat tugagach, hisobga kirish va uni qayta tiklash imkoni bo'lmaydi.",
+  "accountClosureSendCode": "Tasdiqlash kodini olish",
+  "accountClosureCodeSent": "Kod {method} orqali yuborildi. Uni kiriting va o'chirishni tasdiqlang.",
+  "@accountClosureCodeSent": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "accountClosureCodeSentPlain": "Kod yuborildi. Uni kiriting va o'chirishni tasdiqlang.",
+  "accountClosureMethodBot": "Tezkor Himoya Telegram boti",
+  "accountClosureMethodSms": "SMS",
+  "accountClosureMethodGateway": "Telegram Verification Codes",
+  "accountClosureCodeBlocked": "Kod eskirgan yoki ko'p marta xato kiritildi. Yangi kod oling.",
+  "accountClosureCodeStale": "Tasdiqlash muddati o'tdi. Yangi kod oling.",
+  "accountClosureCancelExpired": "Bekor qilish muddati tugagan. Hisob o'chirilmoqda.",
+  "accountClosureConsent": "Yuqoridagilarni o'qidim va hisobim o'chirilishiga roziman",
+  "accountClosureConsentNeeded": "Davom etish uchun roziligingizni belgilang",
+  "accountClosureConfirm": "Hisobni o'chirish",
+  "accountClosureStepTerms": "Shartlar",
+  "accountClosureStepCode": "Tasdiqlash",
+  "accountClosureBlockedTitle": "Avval quyidagilarni yakunlang",
+  "accountClosureBlockedLead": "Bular yakunlangach, hisobni o'chirish mumkin.",
+  "accountClosureKindActiveOrder": "Faol buyurtma",
+  "accountClosureKindActiveCase": "Faol ish",
+  "accountClosureKindActiveDocumentRequest": "Hujjat so'rovi",
+  "accountClosureKindActiveCall": "Davom etayotgan qo'ng'iroq",
+  "accountClosureKindActiveSubscription": "Faol obuna",
+  "accountClosureKindOpenPayment": "Yakunlanmagan to'lov",
+  "accountClosureKindFinancialObligation": "Yakunlanmagan hisob-kitob",
+  "accountClosureKindOther": "Yakunlanmagan ish",
+  "accountClosureSubEnds": "{date} gacha faol",
+  "@accountClosureSubEnds": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountClosureAutoRenewOn": "Avtomatik yangilanadi",
+  "accountClosureAutoRenewOff": "Avtomatik yangilash o'chirilgan",
+  "accountClosureAutoRenewAction": "Avtomatik yangilashni o'chirish",
+  "accountClosureAutoRenewTitle": "Avtomatik yangilash o'chirilsinmi?",
+  "accountClosureAutoRenewLead": "Obuna joriy davr oxirigacha ishlaydi. To'langan summa qaytarilmaydi. Davr tugagach, hisobni o'chirish mumkin.",
+  "accountClosureAutoRenewDone": "Avtomatik yangilash o'chirildi",
+  "accountClosureDoneTitle": "Hisobingiz o'chirishga yuborildi",
+  "accountClosureDoneText": "Ma'lumotlaringiz {date} kuni to'liq o'chiriladi. Shu kungacha hisobingizga kirib, o'chirishni bekor qilishingiz mumkin.",
+  "@accountClosureDoneText": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountClosureDoneTextPlain": "Belgilangan kungacha hisobingizga kirib, o'chirishni bekor qilishingiz mumkin.",
+  "accountClosureDoneButton": "Tushunarli",
+  "accountClosureStatusTitle": "Hisobingiz o'chirilmoqda",
+  "accountClosureStatusText": "Ma'lumotlaringiz {date} kuni to'liq o'chiriladi. Shu kungacha o'chirishni bekor qilib, hisobingizni tiklashingiz mumkin.",
+  "@accountClosureStatusText": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountClosureStatusTextPlain": "O'chirishni bekor qilib, hisobingizni tiklashingiz mumkin.",
+  "accountClosureHoldTitle": "O'chirish to'xtab turibdi",
+  "accountClosureHoldText": "Yakuniy tekshiruvda yakunlanmagan ishlar topildi. Ularni yakunlang yoki o'chirishni bekor qiling.",
+  "accountClosureCancel": "O'chirishni bekor qilish",
+  "accountClosureCancelProcess": "O'chirishni bekor qilyapmiz.",
+  "accountClosureCancelDoneTitle": "Hisobingiz tiklandi",
+  "accountClosureCancelDoneText": "Davom etish uchun hisobingizga qayta kiring.",
+  "accountClosureCancelledNotice": "O'chirish bekor qilindi. Hisobingizga qayta kiring.",
+  "accountClosureCannotCancel": "O'chirishni endi bekor qilib bo'lmaydi.",
+  "accountClosureCompletedTitle": "Hisob o'chirildi",
+  "accountClosureCompletedText": "Bu hisobga endi kirib bo'lmaydi.",
+  "accountClosureMissingTitle": "So'rov topilmadi",
+  "accountClosureMissingText": "Hisobingizga qayta kiring.",
+  "accountClosureSignOut": "Chiqish"
+}

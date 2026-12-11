@@ -1,0 +1,22 @@
+{
+  "lawyerProfileNew": "Yangi",
+  "lawyerProfileAreas": "Yo'nalishlar",
+  "lawyerProfilePlace": "Hudud",
+  "lawyerProfileLanguages": "Tillar",
+  "lawyerProfileOrganization": "Tashkilot",
+  "lawyerProfileVerifiedText": "4 bosqichli tekshiruvdan o'tgan",
+  "lawyerProfileFactA11y": "{label}: {value}",
+  "@lawyerProfileFactA11y": {
+    "placeholders": {
+      "label": {"type": "String"},
+      "value": {"type": "String"}
+    }
+  },
+  "lawyerProfileRatingA11y": "Reyting {rating}, {reviews}",
+  "@lawyerProfileRatingA11y": {
+    "placeholders": {
+      "rating": {"type": "String"},
+      "reviews": {"type": "String"}
+    }
+  }
+}

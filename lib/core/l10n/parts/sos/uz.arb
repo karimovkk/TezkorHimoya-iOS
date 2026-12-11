@@ -1,0 +1,83 @@
+{
+  "sosTitle": "Shoshilinch yordam",
+  "sosLead": "Tugmani bosing, navbatchi advokat siz bilan bog'lanadi.",
+  "sosCallNow": "Hoziroq qo'ng'iroq qiling",
+  "sosCallFailed": "Qo'ng'iroq qilib bo'lmadi. Raqamni qo'lda tering: {phone}",
+  "@sosCallFailed": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "sosCatLabel": "Vaziyat turi",
+  "sosCatArrest": "Hibsga olindi",
+  "sosCatPolice": "Politsiya chaqirdi",
+  "sosCatCourt": "Sud jarayoni",
+  "sosCatSearch": "Tintuv",
+  "sosCatContract": "Shoshilinch shartnoma",
+  "sosCatOther": "Boshqa",
+  "sosDescLabel": "Qisqacha nima bo'ldi?",
+  "sosDescHint": "Vaziyatni bir-ikki jumlada yozing…",
+  "sosConnect": "Navbatchi advokatga ulanish",
+  "sosConnectHint": "Tugmani bosganingizda navbatchi advokat darhol xabardor qilinadi.",
+  "sosConnecting": "Ulanmoqda…",
+  "sosConnectingSub": "Navbatchi advokat qidirilmoqda",
+  "sosConnectedTitle": "Advokat topildi",
+  "sosDutyLawyer": "Navbatchi advokat",
+  "sosDutyRole": "Navbatchi yuridik yordam",
+  "sosOpenChat": "Chatni ochish",
+  "sosSentTitle": "So'rovingiz qabul qilindi",
+  "sosSentSub": "Navbatchi advokat tez orada siz bilan bog'lanadi.",
+  "sosAgain": "Qaytadan yuborish",
+  "sosFailedTitle": "So'rovni yuborib bo'lmadi",
+  "sosFailedHotline": "Vaqtni yo'qotmang. Qo'ng'iroq markazimizga hoziroq qo'ng'iroq qiling.",
+  "sosUnavailable": "Shoshilinch so'rov xizmati hozircha ishlamayapti.",
+  "sosEdit": "Ma'lumotni o'zgartirish",
+  "sosPlanLockedTitle": "Shoshilinch yordam faqat «Shaxsiy advokat» tarifida",
+  "sosPlanLockedText": "Shoshilinch yordamdan foydalanish uchun «Shaxsiy advokat» tarifini oling.",
+  "sosPlanChooseHint": "Tarif faollashishi bilan shoshilinch yordam shu yerda ochiladi.",
+  "sosPlanSheetTitle": "Bu xizmat «Shaxsiy advokat» tarifini sotib olganlar uchun ishlaydi",
+  "sosPlanSheetText": "Tarif faollashgach, shoshilinch vaziyatda shu sahifadan navbatchi advokatga ulanasiz.",
+  "sosPlanBuy": "Tarifni sotib olish",
+  "sosLimitTitle": "Shoshilinch yordam daqiqalari tugadi",
+  "sosLimitResetOn": "Daqiqalar {date} da yangilanadi.",
+  "@sosLimitResetOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sosLimitResetEvery": "Daqiqalar tarif boshlangan kundan har 30 kunda yangilanadi.",
+  "sosLimitHotline": "Shoshilinch vaziyatda ishonch telefonimiz orqali yordam olasiz.",
+  "sosHistoryTitle": "Murojaatlarim",
+  "sosHistoryEmpty": "Hali murojaat yo'q.",
+  "sosHistoryLawyer": "Advokat: {name}",
+  "@sosHistoryLawyer": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sosHistoryCancel": "Bekor qilish",
+  "sosHistoryCancelTitle": "Murojaatni bekor qilasizmi?",
+  "sosHistoryCancelLead": "Navbatchi advokat endi bog'lanmaydi. Kerak bo'lsa, yangi murojaat yuborasiz.",
+  "sosHistoryCancelConfirm": "Ha, bekor qilinsin",
+  "sosHistoryCancelled": "Murojaat bekor qilindi",
+  "sosHistoryNotCancellable": "Bu murojaat yakunlangan. Uni bekor qilib bo'lmaydi.",
+  "sosHistoryCancelForbidden": "Bu murojaatni bekor qilishga ruxsat yo'q.",
+  "sosStatusRinging": "Operator chaqirilmoqda",
+  "sosStatusAssigned": "Advokat biriktirildi",
+  "sosStatusOnTheWay": "Advokat yo'lda",
+  "sosStatusArrived": "Advokat yetib keldi",
+  "sosStatusInProgress": "Jarayonda",
+  "sosStatusDone": "Yakunlandi",
+  "sosStatusCancelled": "Bekor qilindi",
+  "sosStatusClosed": "Yopildi",
+  "sosLiveSearching": "Advokat qidirilmoqda",
+  "sosLiveTimer": "Yuborilganiga",
+  "sosLiveBadge": "Ulandi",
+  "sosLiveDone": "Murojaat yakunlandi"
+}

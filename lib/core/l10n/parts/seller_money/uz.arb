@@ -1,0 +1,126 @@
+{
+  "sellerMoneyBalance": "Tezkor Himoya balansi",
+  "sellerMoneyPending": "Kutilmoqda",
+  "sellerMoneyMonthPill": "Bu oy: {amount}",
+  "@sellerMoneyMonthPill": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMoneyFirstPayout": "Birinchi to'langan buyurtmadan keyin shu yerda ko'rinadi",
+  "sellerMoneyNoData": "Ma'lumot hozircha yo'q",
+  "sellerMoneyOpenHint": "Hisob-kitobni ochish",
+  "sellerMoneyTitle": "Hisob-kitob",
+  "sellerMoneyIncome": "Daromad",
+  "sellerMoneyToday": "Bugungi daromad",
+  "sellerMoneyMonth": "Bu oy tushum",
+  "sellerMoneyViaLexgo": "Tezkor Himoya orqali daromad",
+  "sellerMoneyPeriodAllTime": "Butun davr",
+  "sellerMoneyPeriodMonth": "Shu oy",
+  "sellerMoneyPeriodToday": "Bugun",
+  "sellerMoneyStages": "Tezkor Himoya har bir buyurtma bo'yicha to'lovni bosqichma-bosqich o'tkazadi.",
+  "sellerMoneyRecent": "So'nggi buyurtmalar",
+  "sellerMoneyRecentLead": "Summa buyurtmaning to'liq narxi.",
+  "sellerMoneyClientPaid": "Mijoz to'lagan",
+  "sellerMoneyClientWaiting": "Mijoz to'lovi kutilmoqda",
+  "sellerMoneyRecentEmptyTitle": "Hozircha buyurtma yo'q",
+  "sellerMoneyRecentEmptyText": "Mijoz buyurtma bersa, summasi shu yerda ko'rinadi.",
+  "sellerMoneyLocked": "Hisob-kitob hisobingiz tasdiqlangach ochiladi.",
+  "sellerMoneyMore": "Yana {count} ta",
+  "@sellerMoneyMore": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerMoneyLess": "Yig'ish",
+  "sellerMoneyNoDate": "Sanasi ko'rsatilmagan",
+  "sellerMoneyToastPayoutTitle": "To'lov o'tkazildi",
+  "sellerMoneyToastPayoutText": "Bajarilgan ish uchun to'lov hisobingizga o'tkazildi.",
+  "sellerMoneyToastPaidTitle": "Buyurtma to'landi",
+  "sellerMoneyToastPaidText": "Mijoz to'lovi tasdiqlandi. Buyurtmani ochib, keyingi qadamni ko'ring.",
+  "sellerMoneyToastOfferTitle": "Yangi narx taklifi",
+  "sellerMoneyToastOfferText": "Mijoz buyurtma uchun boshqa narx taklif qildi. Taklif muddati tugashidan oldin javob bering.",
+  "sellerMoneyToastReworkTitle": "Ish qayta ochildi",
+  "sellerMoneyToastReworkText": "Shikoyat asosli topildi. Buyurtma «Bajarilgan»dan «Jarayonda»ga qaytdi. Ishni qayta bajaring.",
+  "sellerMoneyToastComplaintRefundTitle": "Shikoyat bo'yicha pul qaytariladi",
+  "sellerMoneyToastComplaintRefundText": "Call-markaz mijozga pulni qaytarishga qaror qildi.",
+  "sellerMoneyToastComplaintClosedTitle": "Shikoyat yopildi",
+  "sellerMoneyToastComplaintClosedText": "Shikoyat asossiz topildi. To'lov o'tkazishga tayyor.",
+  "sellerMoneyToastComplaintOtherTitle": "Shikoyat bo'yicha qaror chiqdi",
+  "sellerMoneyToastComplaintOtherText": "Qarorni buyurtma sahifasida ko'ring.",
+  "sellerMoneyToastReviewCreatedTitle": "Bekor qilish so'rovi ko'rib chiqilmoqda",
+  "sellerMoneyToastReviewCreatedText": "Operator so'rovni ko'rib chiqadi, muddat to'xtatildi.",
+  "sellerMoneyToastReviewResolvedTitle": "Bekor qilish so'rovi hal qilindi",
+  "sellerMoneyToastReviewContinue": "Ish davom etadi.",
+  "sellerMoneyToastReviewNewPrice": "Buyurtma uchun yangi narx belgilandi.",
+  "sellerMoneyToastReviewCancel": "Buyurtma bekor qilindi.",
+  "sellerMoneyToastReviewReassign": "Buyurtma boshqa ijrochiga o'tkazildi.",
+  "sellerMoneyToastReviewRefund": "Mijozga pulni qaytarish boshlandi.",
+  "sellerMoneyToastReviewOther": "Qaror tafsilotlarini buyurtmada ko'ring.",
+  "sellerMoneyToastReviewChat": "Muhokama uchun operator bilan alohida chat ochildi.",
+  "sellerMoneyToastChatOpenedTitle": "Muhokama ochildi",
+  "sellerMoneyToastChatOpenedText": "Call-markaz bekor qilish bo'yicha alohida muhokama ochdi.",
+  "sellerMoneyToastChatClosedTitle": "Muhokama yopildi",
+  "sellerMoneyToastChatClosedText": "Muhokama tarixi o'qish uchun qoldi.",
+  "sellerMoneyToastReassignTitle": "Buyurtma qayta biriktirildi",
+  "sellerMoneyToastReassignText": "Operator buyurtmani qayta biriktirdi. Holatini buyurtma sahifasida ko'ring.",
+  "sellerMoneyToastExtraApprovedTitle": "Qo'shimcha to'lov tasdiqlandi",
+  "sellerMoneyToastExtraApprovedText": "Ish yangi narx bilan davom etmoqda.",
+  "sellerMoneyToastExtraRejectedTitle": "Qo'shimcha to'lov rad etildi",
+  "sellerMoneyToastExtraRejectedText": "Ish oldingi shartlar bo'yicha davom etadi.",
+  "sellerMoneyToastExtraEscalatedTitle": "Qo'shimcha to'lov operatorda",
+  "sellerMoneyToastExtraEscalatedText": "24 soat ichida tasdiqlanmadi. Endi buni operator ko'rib chiqadi.",
+  "sellerMoneyToastExtraExpiredTitle": "Qo'shimcha to'lov muddati tugadi",
+  "sellerMoneyToastExtraExpiredText": "So'rov 24 soat ichida tasdiqlanmadi.",
+  "sellerMoneyToastExtraWarningTitle": "Qo'shimcha to'lov muddati tugayapti",
+  "sellerMoneyToastExtraWarningText": "So'rov tez orada operatorga o'tadi.",
+  "sellerMoneyToastRefundApprovedTitle": "Mijozga pul qaytarish tasdiqlandi",
+  "sellerMoneyToastRefundApprovedText": "To'lov holatini buyurtma sahifasida ko'ring.",
+  "sellerMoneyToastRefundRejectedTitle": "Pul qaytarish rad etildi",
+  "sellerMoneyToastRefundRejectedText": "Batafsil ma'lumot buyurtma sahifasida.",
+  "sellerMoneyToastRefundProcessingTitle": "Mijozga pul qaytarilmoqda",
+  "sellerMoneyToastRefundProcessingText": "Operator qaytarishni bajarmoqda; holati buyurtma sahifasida ko'rinadi.",
+  "sellerMoneyCompactMln": "{n} mln",
+  "@sellerMoneyCompactMln": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMoneyCompactK": "{n} ming",
+  "@sellerMoneyCompactK": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMoneyMonthShort": "Bu oy +{amount}",
+  "@sellerMoneyMonthShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerMoneyHide": "Summani yashirish",
+  "sellerMoneyShow": "Summani ko'rsatish",
+  "sellerMoneyHidden": "Summa yashirilgan",
+  "sellerMoneyPayoutState": "To'lovlar holati",
+  "sellerMoneyReleased": "O'tkazishga yuborilgan",
+  "sellerMoneyHeld": "Ushlab turilgan",
+  "sellerMoneyAuthor": "Muallif ulushi",
+  "sellerMoneyAuthorPending": "Yana {amount} kutilmoqda",
+  "@sellerMoneyAuthorPending": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  }
+}

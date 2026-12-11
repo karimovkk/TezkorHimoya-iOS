@@ -1,0 +1,10 @@
+{
+  "activityJournalTitle": "Activity log",
+  "activityJournalLead": "Every action on your account: who, when, from which device and what changed.",
+  "activityJournalExport": "Download Excel",
+  "activityJournalEmpty": "No entries yet",
+  "activityJournalMore": "Show more",
+  "activityHistoryTitle": "History",
+  "activityHistoryOpen": "History",
+  "activityHistoryAll": "Full history"
+}

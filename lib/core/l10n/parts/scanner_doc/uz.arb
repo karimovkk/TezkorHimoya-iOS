@@ -1,0 +1,75 @@
+{
+  "scannerDocRetake": "Qayta olish",
+  "scannerDocRotateLeft": "Chapga",
+  "scannerDocAnnotate": "Belgilash",
+  "scannerDocDone": "Tayyor",
+  "scannerDocCompare": "Solishtirish",
+  "scannerDocCompareOriginal": "Asl",
+  "scannerDocCompareResult": "Natija",
+  "scannerDocPrev": "Oldingi sahifa",
+  "scannerDocNext": "Keyingi sahifa",
+  "scannerDocDeletePage": "Sahifani o'chirish",
+  "scannerDocRetakeHint": "Sahifa o'rniga yangi surat olinadi",
+  "scannerDocAdd": "Qo'shish",
+  "scannerDocEdit": "Tahrirlash",
+  "scannerDocWord": "Word'ga",
+  "scannerDocSignAction": "Imzolash",
+  "scannerDocContinue": "Sahifa qo'shishda davom etish",
+  "scannerDocGrid": "To'r ko'rinishi",
+  "scannerDocList": "Ketma-ket ko'rinish",
+  "scannerDocSelect": "Tanlash",
+  "scannerDocSelectAll": "Hammasini tanlash",
+  "scannerDocSelectNone": "Tanlovni bekor qilish",
+  "scannerDocSelectHint": "Sahifalarni tanlang",
+  "scannerDocMore": "Yana",
+  "scannerDocSendElsewhere": "Fayllarga yoki chatga yuborish",
+  "scannerDocViewPdf": "PDF'ni ko'rish",
+  "scannerDocShareImages": "Rasmlar sifatida ulashish",
+  "scannerDocSaved": "Skanerlarimga saqlandi",
+  "scannerDocWordWorking": "Matn o'qilmoqda…",
+  "scannerDocWordFailed": "Word hujjatini tayyorlab bo'lmadi",
+  "scannerDocWordEmpty": "Sahifalarda matn topilmadi",
+  "scannerDocOpenFailed": "Skanni ochib bo'lmadi",
+  "scannerDocLeaveTitle": "O'zgarishlar saqlansinmi?",
+  "scannerDocLeaveLead": "Hujjatga kiritilgan o'zgarishlar hali saqlanmagan.",
+  "scannerDocLeaveSave": "Saqlash",
+  "scannerDocLeaveDiscard": "Saqlamasdan chiqish",
+  "scannerDocSelected": "{count, plural, other{{count} ta tanlandi}}",
+  "@scannerDocSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerDocPagesDeleted": "{count, plural, other{{count} ta sahifa o'chirildi}}",
+  "@scannerDocPagesDeleted": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerDocPageBadge": "{page}/{total}",
+  "@scannerDocPageBadge": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "scannerDocPageLabel": "{page}-sahifa, jami {total}",
+  "@scannerDocPageLabel": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "@@locale": "uz",
+  "sellerServicesCfgLimitsTitle": "Narx chegaralari",
+  "sellerServicesCfgLimitsLead": "Summalar va talablar holatini Tezkor Himoya hisoblaydi.",
+  "sellerServicesCfgLimitsRange": "{min} – {max}",
+  "@sellerServicesCfgLimitsRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsUpTo": "{max} gacha",
+  "@sellerServicesCfgLimitsUpTo": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsFrom": "{min} dan",
+  "@sellerServicesCfgLimitsFrom": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsMin": "Eng past narx (50%)",
+  "sellerServicesCfgLimitsMine": "Tizim narxi",
+  "sellerServicesCfgLimitsService": "Hamma talab bajarilsa",
+  "sellerServicesCfgLimitsRecommended": "Tavsiya narxi",
+  "sellerServicesCfgLimitsNoMin": "Cheklanmagan",
+  "sellerServicesCfgLimitsNoMax": "Hali belgilanmagan",
+  "sellerServicesCfgLimitsDiscount": "Tizim narxidan ko'pi bilan {pct}% arzon qo'yish mumkin.",
+  "@sellerServicesCfgLimitsDiscount": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsNoBelow": "Tizim narxidan past qo'yib bo'lmaydi.",
+  "sellerServicesCfgLimitsGrowth": "Talablarni bajarsangiz, tizim narxi yana {pct}% gacha oshadi.",
+  "@sellerServicesCfgLimitsGrowth": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsUnlock": "Narxni {max} gacha oshirish mumkin",
+  "@sellerServicesCfgLimitsUnlock": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsReqTitle": "Yuqori narx uchun talablar",
+  "sellerServicesCfgLimitsReqCount": "{total} tadan {met} tasi bajarilgan",
+  "@sellerServicesCfgLimitsReqCount": {
+    "placeholders": {
+      "met": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsReqMet": "Bajarilgan",
+  "sellerServicesCfgLimitsReqUnmet": "Bajarilmagan",
+  "sellerServicesCfgLimitsReqUnknown": "Holati hisoblanmagan",
+  "sellerServicesCfgLimitsNow": "Hozir",
+  "sellerServicesCfgLimitsNeed": "Kerak",
+  "sellerServicesCfgLimitsNoCurrent": "hali hisoblanmagan",
+  "sellerServicesCfgLimitsYes": "Ha",
+  "sellerServicesCfgLimitsNo": "Yo'q",
+  "sellerServicesCfgLimitsYears": "{n} yil",
+  "@sellerServicesCfgLimitsYears": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsAnyOf": "Quyidagilardan istalgan bittasini bajarsangiz yetadi:",
+  "sellerServicesCfgLimitsAlt": "{n}-variant",
+  "@sellerServicesCfgLimitsAlt": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesCfgLimitsProgress": "{n}%",
+  "@sellerServicesCfgLimitsProgress": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgReqVerified": "Tasdiqlangan profil",
+  "sellerServicesCfgReqExperience": "Ish tajribasi",
+  "sellerServicesCfgReqLawyerExperience": "Yuristlik tajribasi",
+  "sellerServicesCfgReqSectorExperience": "Soha bo'yicha tajriba",
+  "sellerServicesCfgReqPerformance": "Ish natijalari",
+  "sellerServicesCfgReqClientRating": "Mijozlar bahosi",
+  "sellerServicesCfgReqRating": "Reyting",
+  "sellerServicesCfgReqOrders": "Bajarilgan buyurtmalar",
+  "sellerServicesCfgReqOther": "Boshqa mezon",
+  "sellerServicesCfgFieldWins": "G'alabalar",
+  "sellerServicesCfgFieldSuccessRate": "Muvaffaqiyat, %",
+  "sellerServicesCfgFieldTotalCases": "Jami ishlar",
+  "sellerServicesCfgFieldReviews": "Sharhlar",
+  "sellerServicesCfgFieldYears": "Yillar",
+  "sellerServicesCfgFieldPartialWins": "Qisman g'alabalar",
+  "sellerServicesCfgFieldOrders": "Buyurtmalar",
+  "sellerServicesCfgFieldOther": "Boshqa ko'rsatkich",
+  "sellerServicesCfgExplanationTitle": "Narx izohi",
+  "sellerServicesCfgExplanationHint": "Oxirgi saqlashda Tezkor Himoya bergan izoh",
+  "sellerServicesCfgNegTitle": "Narx kelishuviga ruxsat",
+  "sellerServicesCfgNegHint": "Yoqsangiz, mijoz to'lovdan oldin pastroq narx taklif qila oladi. Taklif 24 soat amal qiladi.",
+  "sellerServicesCfgNegMin": "Kelishuvdagi eng past narx: {price}",
+  "@sellerServicesCfgNegMin": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgNegRange": "Kelishilgan narx tizim narxidan ({max}) oshmaydi.",
+  "@sellerServicesCfgNegRange": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgNegRangeNoMax": "Kelishilgan narx tizim narxidan oshmaydi.",
+  "sellerServicesCfgNegActiveOnly": "Faqat faol xizmatda ishlaydi.",
+  "sellerServicesCfgNegUnknown": "Joriy tanlov noma'lum. Saqlasangiz, shu holat yoziladi.",
+  "sellerServicesCfgNegOn": "Narx kelishuvi yoqilgan",
+  "sellerServicesCfgRulesTitle": "Qo'shimcha qoidalar",
+  "sellerServicesCfgRulesLead": "Tezkor Himoya ruxsat bergan qoidalardan xizmatingizga qo'shmoqchi bo'lganlaringizni belgilang. Ular mijozga «Advokatning o'z qoidasi» belgisi bilan ko'rinadi.",
+  "sellerServicesCfgRulesCount": "{count, plural, other{{count} ta tanlandi}}",
+  "@sellerServicesCfgRulesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesCfgRulesRead": "Qoida matnini o'qish",
+  "sellerServicesCfgRulesUntitled": "Nomsiz qoida",
+  "sellerServicesCfgRulesNotSelectable": "Tanlangan qoidalardan birini bu xizmatga qo'shib bo'lmaydi. Ro'yxat yangilandi. Qoidalarni qaytadan tanlab, saqlang.",
+  "sellerServicesCfgRulesNotSelectableNamed": "Bu qoidalarni xizmatingizga qo'shib bo'lmaydi: {list}. Ro'yxat yangilandi. Qaytadan tanlab, saqlang.",
+  "@sellerServicesCfgRulesNotSelectableNamed": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgGateTitle": "{count, plural, other{{count} ta qoida qabul qilinmagan}}",
+  "@sellerServicesCfgGateTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerServicesCfgGateText": "Qabul qilmaguningizcha xizmatni yoqib bo'lmaydi.",
+  "sellerServicesCfgGateAction": "Ko'rib chiqish",
+  "sellerServicesCfgGateError": "Qoidalar holatini yuklab bo'lmadi. Xizmatni yoqayotganda u yana tekshiriladi.",
+  "sellerServicesCfgReviewLead": "Qoidalarni har bir sotuvchi o'zi qabul qiladi. Yangi versiya chiqsa, uni qabul qilmaguningizcha xizmatlarni yoqib bo'lmaydi.",
+  "sellerServicesCfgReviewDoneText": "Avval faol bo'lgan xizmatlaringiz o'zi tiklanadi.",
+  "sellerServicesCfgReviewDevice": "Qabul qilish shu qurilma nomi bilan yoziladi: {device}",
+  "@sellerServicesCfgReviewDevice": {
+    "placeholders": {
+      "device": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgOwnerRulesNote": "A'zo yangi xizmat qoidalarini o'zi qabul qilishi kerak. U qabul qilmaguncha xizmatni yoqib bo'lmaydi.",
+  "sellerServicesCfgSearchHint": "Xizmatlarim ichidan qidirish",
+  "sellerServicesCfgCardCatalogPrice": "Katalog narxi",
+  "sellerServicesCfgCardModifiers": "Narxga ta'sir: {list}",
+  "@sellerServicesCfgCardModifiers": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgModRegion": "Hudud",
+  "sellerServicesCfgModExperience": "Tajriba",
+  "sellerServicesCfgModSellerPremium": "Yuqori natijalar",
+  "sellerServicesCfgModRatingPremium": "Yuqori reyting",
+  "sellerServicesCfgModSectorPremium": "Soha tajribasi",
+  "sellerServicesCfgModReferral": "Taklif chegirmasi",
+  "sellerServicesCfgModDiscount": "Chegirma",
+  "sellerServicesCfgTermsTitle": "Mijozga va'da",
+  "sellerServicesCfgTermsLead": "Xizmat sahifasida mijoz shu shartlarni ko'radi.",
+  "sellerServicesCfgTermsDuration": "Bajarish muddati",
+  "sellerServicesCfgTermsMinutes": "{n} daqiqa",
+  "@sellerServicesCfgTermsMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsHours": "{n} soat",
+  "@sellerServicesCfgTermsHours": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsDays": "{n} kun",
+  "@sellerServicesCfgTermsDays": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsBusinessDays": "{n} ish kuni",
+  "@sellerServicesCfgTermsBusinessDays": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsWeeks": "{n} hafta",
+  "@sellerServicesCfgTermsWeeks": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsMonths": "{n} oy",
+  "@sellerServicesCfgTermsMonths": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgTermsStartAccept": "ish boshlangandan keyin",
+  "sellerServicesCfgTermsStartPayment": "to'lovdan keyin",
+  "sellerServicesCfgTermsBusinessNote": "Faqat ish kunlari hisoblanadi.",
+  "sellerServicesCfgTermsGuarantees": "Kafolatlar",
+  "sellerServicesCfgTermsChecklist": "Nima qilinadi",
+  "sellerServicesCfgTermsRequired": "majburiy",
+  "sellerServicesCfgTermsRules": "Ijrochi qoidalari",
+  "sellerServicesCfgTermsRulesLead": "Siz xizmatni shu qoidalar asosida bajarasiz.",
+  "sellerServicesCfgPreviewTitle": "Mijozga qanday ko'rinadi",
+  "sellerServicesCfgPreviewLead": "Profilingizdagi xizmat kartasi shunday ko'rinadi. Narx va izoh hali saqlanmagan.",
+  "sellerServicesCfgPreviewOrder": "Buyurtma berish",
+  "sellerServicesCfgPreviewNoPrice": "Narx kelishiladi",
+  "sellerServicesCfgSystemPrice": "Tizim narxi",
+  "sellerServicesCfgFloorPrice": "Eng past narx (50%)",
+  "sellerServicesCfgSystemPriceValue": "Tizim narxi: {price}",
+  "@sellerServicesCfgSystemPriceValue": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgPriceLead": "Narxni tizim hisoblaydi. Siz uni faqat pasaytira olasiz.",
+  "sellerServicesCfgUseSystemPrice": "Tizim narxini qo'yish: {price}",
+  "@sellerServicesCfgUseSystemPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgPriceAboveSystem": "Tizim narxidan yuqori qo'yib bo'lmaydi. Tizim narxi: {max}.",
+  "@sellerServicesCfgPriceAboveSystem": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgPriceAboveSystemNoValue": "Tizim narxidan yuqori qo'yib bo'lmaydi.",
+  "sellerServicesCfgPriceBelowFloor": "Tizim narxining 50 foizidan past qo'yib bo'lmaydi. Eng past narx: {min}.",
+  "@sellerServicesCfgPriceBelowFloor": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgPriceBelowFloorNoValue": "Tizim narxining 50 foizidan past qo'yib bo'lmaydi.",
+  "sellerServicesCfgGrowthTitle": "Narxni oshirish uchun",
+  "sellerServicesCfgGrowthUpTo": "Hammasini bajarsangiz, tizim narxi {price} bo'ladi.",
+  "@sellerServicesCfgGrowthUpTo": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgGrowthCurrent": "Bajargan talablaringiz narxni {pct}% oshirgan.",
+  "@sellerServicesCfgGrowthCurrent": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgGrowthPlus": "+{pct}%",
+  "@sellerServicesCfgGrowthPlus": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerServicesCfgBandLine": "Tizim narxi: {max}. Eng past narx (50%): {min}.",
+  "@sellerServicesCfgBandLine": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      }
+    }
+  }
+}

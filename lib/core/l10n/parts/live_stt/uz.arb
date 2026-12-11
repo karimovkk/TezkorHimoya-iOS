@@ -1,0 +1,51 @@
+{
+  "liveSttDictate": "Gapirib yozish",
+  "liveSttLanguage": "Gapirib yozish tili",
+  "liveSttListening": "Gapiring…",
+  "liveSttFinishing": "Matnga aylantirilmoqda…",
+  "liveSttDone": "Tayyor",
+  "liveSttCancel": "Bekor qilish",
+  "liveSttShort": "Gapirish uchun tugmani bosib turing",
+  "liveSttEmpty": "Gap eshitilmadi. Qaytadan, aniqroq gapiring.",
+  "liveSttIncomplete": "Matnning bir qismi yozilmadi. Tekshirib, to'ldiring.",
+  "liveSttMaxDuration": "{minutes} daqiqa bo'ldi, yozish to'xtadi. Davom etish uchun yana bosing.",
+  "@liveSttMaxDuration": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "liveSttLost": "Aloqa uzildi. Matnni tekshirib, davom ettiring.",
+  "liveSttBusy": "Gapirib yozish hozir band. Birozdan keyin urinib ko'ring.",
+  "liveSttRateSeconds": "Juda ko'p urinish. {seconds} soniyadan keyin qayta urinib ko'ring.",
+  "@liveSttRateSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "liveSttRateMinutes": "Juda ko'p urinish. {minutes} daqiqadan keyin qayta urinib ko'ring.",
+  "@liveSttRateMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "liveSttDuplicate": "Gapirib yozish boshqa qurilmada ochiq. Avval o'sha yerda tugating.",
+  "liveSttInCall": "Qo'ng'iroq paytida gapirib yozib bo'lmaydi",
+  "liveSttMicBusy": "Mikrofon band. Birozdan keyin urinib ko'ring.",
+  "liveSttFailed": "Ovozni matnga aylantirib bo'lmadi. Qayta urinib ko'ring.",
+  "liveSttSaveFailed": "Tilni saqlab bo'lmadi. Qayta urinib ko'ring.",
+  "liveSttLanguageA11y": "Gapirib yozish tili: {name}",
+  "@liveSttLanguageA11y": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "liveSttMicDenied": "Gapirib yozish uchun telefon sozlamalarida Tezkor Himoya ilovasiga mikrofon ruxsatini bering."
+}

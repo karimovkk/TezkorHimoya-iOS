@@ -1,0 +1,336 @@
+{
+  "documentsTitle": "Huquqiy hujjatlar",
+  "documentsMyDocuments": "Yuridik hujjatlarim",
+  "documentsSearchHint": "Hujjat qidirish: ariza, shartnoma…",
+  "documentsAllLanguages": "Barcha tillar",
+  "documentsTemplatesCount": "{n} ta shablon",
+  "@documentsTemplatesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsCatCivil": "Fuqarolik",
+  "documentsCatEconomic": "Iqtisodiy",
+  "documentsCatAdministrative": "Ma'muriy",
+  "documentsCatCriminal": "Jinoyat",
+  "documentsLangUzCyrl": "O'zbekcha (kirill)",
+  "documentsLangUzLatn": "O'zbekcha (lotin)",
+  "documentsLangRu": "Ruscha",
+  "documentsLangEn": "Inglizcha",
+  "documentsFreeView": "Ko'rish bepul",
+  "documentsDocxBadge": "DOCX",
+  "documentsNoMatch": "«{q}» bo'yicha hech narsa topilmadi",
+  "@documentsNoMatch": {
+    "placeholders": {
+      "q": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsNoMatchText": "Boshqa so'z bilan qidirib ko'ring yoki yo'nalishni o'zgartiring.",
+  "documentsEmptyCategory": "Bu yo'nalishda hozircha shablon yo'q",
+  "documentsEmptyCategoryText": "Boshqa yo'nalishni tanlang yoki butun katalogdan qidiring.",
+  "documentsClearSearch": "Qidiruvni tozalash",
+  "documentsLoadMoreFailed": "Yuklab bo'lmadi. Qayta urinib ko'ring",
+  "documentsTemplateMissing": "Shablon topilmadi",
+  "documentsTemplateMissingText": "Bu hujjat olib tashlangan yoki hozir mavjud emas. Katalogdan boshqasini tanlang.",
+  "documentsPreviewTitle": "Hujjat namunasi",
+  "documentsPreviewError": "Namunani ko'rsatib bo'lmadi",
+  "documentsResumeTitle": "Bu hujjat bo'yicha ishingiz bor",
+  "documentsResume": "Davom ettirish",
+  "documentsHowTitle": "Hujjatni qanday tayyorlaymiz?",
+  "documentsFill": "O'zim to'ldiraman",
+  "documentsFillSub": "Konstruktor {n} ta savol beradi. Hujjat javoblaringizdan yig'iladi",
+  "@documentsFillSub": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsFillSubNone": "Konstruktorda to'ldirib, tayyor faylni oling",
+  "documentsStarting": "Konstruktor tayyorlanmoqda…",
+  "documentsLawyer": "Navbatchi advokat bilan tayyorlash",
+  "documentsLawyerSub": "Advokat tanlash shart emas. So'rovni birinchi bo'sh navbatchi advokat oladi",
+  "documentsDownloadClean": "Toza shablonni yuklab olish",
+  "documentsDownloading": "Yuklanmoqda…",
+  "documentsFreeNote": "Namunani ko'rish bepul. Yuklab olish va qo'lda to'ldirish tarifingizga bog'liq.",
+  "documentsPool": "So'rovingiz navbatchi advokatlar navbatiga tushadi. Birinchi bo'lib olgan advokat ishni bajaradi va chat ochiladi.",
+  "documentsNeedHint": "Masalan: ijara shartnomasi kerak, ijara muddati 1 yil, to'lov har oy…",
+  "documentsNeedGuide": "Hujjat uchun kerakli ma'lumotlarni yozing: ism-familiya, rekvizitlar, hudud, idora.",
+  "documentsNeedRequired": "Nima kerakligini qisqacha yozing.",
+  "documentsTypeLabel": "Hujjat turi",
+  "documentsSending": "Yuborilmoqda…",
+  "documentsStartError": "Konstruktorni ochib bo'lmadi",
+  "documentsDownloadError": "Faylni yuklab bo'lmadi",
+  "documentsTabManual": "O'zim to'ldirganlar",
+  "documentsTabAi": "AI bilan",
+  "documentsTabLawyer": "Advokat bilan",
+  "documentsEmpty": "Hozircha hujjat yo'q",
+  "documentsEmptyText": "Hujjat to'ldirganingizda yoki so'rov yuborganingizda, ular shu yerda ko'rinadi.",
+  "documentsBrowse": "Hujjat tanlash",
+  "documentsDownload": "Yuklab olish",
+  "documentsChatOpen": "Advokat bilan chat",
+  "documentsChatNotYet": "Advokat ishni olgach, shu yerda u bilan yozishasiz.",
+  "documentsChatLoadError": "Chatni ochib bo'lmadi. Qayta urining.",
+  "documentsNextFill": "Ma'lumotlarni tekshirib, hujjatni yarating",
+  "documentsNextLawyer": "Advokat tayyorlagach, hujjatni shu sahifada yuklab olasiz",
+  "documentsNextDownload": "Tayyor hujjatni yuklab oling",
+  "documentsNextTrack": "So'rov holatini kuzating",
+  "documentsMeetingActive": "Uchrashuv faol",
+  "documentsStepPay": "To'lov",
+  "documentsStepReview": "Advokat tekshiruvi",
+  "documentsStepReady": "Tayyor",
+  "documentsReadyToast": "Hujjatingiz tayyor. Yuklab olishingiz mumkin.",
+  "documentsStatusQuestionnaire": "Ma'lumotlar to'ldirilmoqda",
+  "documentsStatusReadyToGenerate": "Hujjat yaratishga tayyor",
+  "documentsStatusAwaitingPayment": "To'lov kutilmoqda",
+  "documentsStatusPaymentPending": "To'lov kutilmoqda",
+  "documentsStatusPendingPayment": "To'lov kutilmoqda",
+  "documentsStatusPaymentRequired": "To'lov kutilmoqda",
+  "documentsStatusPaymentCancelled": "To'lov bekor qilingan",
+  "documentsStatusPaymentRejected": "To'lov bekor qilingan",
+  "documentsStatusLawyerReviewRequested": "Advokat tekshiruviga yuborildi",
+  "documentsStatusOpenPool": "Advokat kutilmoqda",
+  "documentsStatusClaimed": "Advokat ish boshladi",
+  "documentsStatusLawyerReview": "Advokat ko'rib chiqmoqda",
+  "documentsStatusPendingReview": "Tekshiruv kutilmoqda",
+  "documentsStatusInReview": "Tayyorlanmoqda",
+  "documentsStatusReview": "Ko'rib chiqilmoqda",
+  "documentsStatusFileReady": "Hujjat tayyor",
+  "documentsStatusRated": "Baholangan",
+  "documentsStatusClosed": "Yopilgan",
+  "documentsStatusRejected": "Rad etilgan",
+  "documentsStatusCancelled": "Bekor qilingan",
+  "documentsNoAccess": "Bu so'rovga kirish huquqingiz yo'q.",
+  "documentsNotFound": "So'rov topilmadi.",
+  "documentsNoFields": "Qo'shimcha ma'lumot shart emas.",
+  "documentsFilledOf": "{done}/{total} to'ldirildi",
+  "@documentsFilledOf": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsMissingN": "{n} ta majburiy maydon to'ldirilmagan",
+  "@documentsMissingN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsAllFilled": "Barcha maydonlar to'ldirildi",
+  "documentsMissingServer": "Ba'zi majburiy maydonlar to'ldirilmagan.",
+  "documentsRequiredField": "Bu maydon majburiy",
+  "documentsSectionN": "{n}-bo'lim",
+  "@documentsSectionN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsGenerate": "Hujjatni yaratish",
+  "documentsSaving": "Saqlanmoqda…",
+  "documentsAnswersFailed": "Javoblar saqlanmadi",
+  "documentsDocPreview": "Hujjat ko'rinishi",
+  "documentsDateHint": "kk.oo.yyyy",
+  "documentsSelectHint": "Tanlang",
+  "documentsFree": "Bepul",
+  "documentsPayLead": "Hujjatni yaratish va ochish uchun to'lang.",
+  "documentsPay": "To'lash va yaratish",
+  "documentsProcessing": "Amalga oshirilmoqda…",
+  "documentsCheckStatus": "Holatni tekshirish",
+  "documentsBackToAnswers": "Ma'lumotlarni tahrirlash",
+  "documentsPayFailed": "To'lov boshlanmadi",
+  "documentsPayOpen": "To'lov sahifasiga o'tish",
+  "documentsPayUnavailable": "To'lov tizimi hozir ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "documentsGeneratingTitle": "Hujjat tayyorlanmoqda",
+  "documentsGeneratingSub": "Hujjat tayyor bo'lishi bilan shu yerda ochiladi. Bu sahifani yopishingiz mumkin.",
+  "documentsLawyerReviewSub": "Navbatchi advokatlar so'rovingizni ko'rib chiqmoqda. Kimdir ishni olishi bilan xabar beramiz.",
+  "documentsLawyerReviewStatus": "Navbatchi advokat kutilyapti",
+  "documentsClaimedTitle": "Advokat ishni oldi",
+  "documentsClaimedSub": "Advokat hujjatingizni tayyorlamoqda. Kerak bo'lsa, u siz bilan bog'lanadi. Hujjat tayyor bo'lishi bilan shu yerda ochiladi.",
+  "documentsPendingTitle": "To'lov amalga oshirilmoqda",
+  "documentsPendingSub": "To'lovingiz tekshirilmoqda. Hujjat tayyor bo'lgach shu yerda ochiladi. Sahifani yopishingiz mumkin.",
+  "documentsStillPending": "To'lov hali tasdiqlanmadi. Birozdan so'ng qayta tekshiring.",
+  "documentsStatusFailed": "Holatni tekshirib bo'lmadi",
+  "documentsConstructorContinue": "Konstruktorda davom etish",
+  "documentsGateTitle": "To'lov kutilmoqda",
+  "documentsGateSub": "So'rov hali advokatlarga yuborilmadi. To'lovdan keyin u advokatlarga avtomatik yuboriladi.",
+  "documentsGateStatus": "To'lov kutilmoqda",
+  "documentsGateNoFacts": "To'lov summasi bu yerda hali ko'rinmayapti.",
+  "documentsGatePayMissing": "To'lov ma'lumoti kelmadi. Yordamga yozing.",
+  "documentsGatePages": "Hujjat: {n} sahifa",
+  "@documentsGatePages": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsGateIncluded": "To'lovsiz: {n} sahifa",
+  "@documentsGateIncluded": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsGateExtra": "Qo'shimcha: {n} sahifa",
+  "@documentsGateExtra": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsGateRefreshHint": "Holat o'zgarganda xabar beramiz. Kutmay, holatni o'zingiz ham tekshirishingiz mumkin.",
+  "documentsGatePooled": "To'lov tasdiqlandi. So'rov advokatlar navbatiga tushdi",
+  "documentsGatePooledSub": "Navbatchi advokat ishni olishi bilan xabar beramiz.",
+  "documentsCancelledTitle": "To'lov bekor qilindi",
+  "documentsCancelledSub": "So'rov advokatlarga yuborilmadi.",
+  "documentsClosedTitle": "So'rov yopilgan",
+  "documentsClosedText": "Bu so'rov yopilgan yoki bekor qilingan. Kerak bo'lsa, katalogdan hujjatni qaytadan tanlang.",
+  "documentsReady": "Hujjatingiz tayyor",
+  "documentsFileGeneric": "Tayyor hujjat",
+  "documentsOpenFile": "Ochish",
+  "documentsKeptInCabinet": "Hujjat kabinetingizda saqlanadi. Qayta yuklab olish limitga kirmaydi.",
+  "documentsStartNew": "Boshqa ma'lumotlar bilan yangi hujjat to'ldirish",
+  "documentsStaleNotice": "Bu hujjat oldinroq ma'lumotlarsiz yaratilgan bo'lishi mumkin. Quyidagi tugma orqali uni qaytadan to'ldiring.",
+  "documentsFileError": "Faylni olib bo'lmadi. Qayta urining.",
+  "documentsPayFirst": "Hujjatni olish uchun avval to'lovni yakunlang.",
+  "documentsReviewOpen": "Advokat tekshiruviga yuborish",
+  "documentsReviewNeedLabel": "Nimani tekshirish kerak?",
+  "documentsReviewNeedDefault": "Konstruktor hujjatimni tekshirib bering",
+  "documentsReviewSubmit": "Yuborish",
+  "documentsReviewSent": "Hujjat advokat tekshiruviga yuborildi. Navbatchi advokatlar ko'rib chiqadi.",
+  "documentsReviewFailed": "Advokat tekshiruviga yuborilmadi",
+  "documentsLawyerPendingLead": "Bu hujjat bo'yicha Navbatchi advokatga so'rov yuborilgan. Ish yakunlanmaguncha yangi so'rov yubora olmaysiz.",
+  "documentsMeetingStarted": "Advokat uchrashuv boshladi. Qo'ng'iroqni qabul qiling.",
+  "documentsMyDocumentsSub": "So'rovlaringiz holati va tayyor fayllar",
+  "documentsCatalogLanguage": "Hujjat tili",
+  "documentsCatalogSearchShort": "Hujjat qidirish",
+  "documentsFlowCase": "ISH",
+  "documentsFlowLawyer": "Advokat",
+  "documentsFlowAssigning": "Tayinlanmoqda",
+  "documentsFlowStepAnswers": "Javoblar",
+  "documentsFlowStepRequest": "So'rov",
+  "documentsFlowStepWork": "Jarayonda",
+  "documentsFlowStepN": "{n}/4-bosqich",
+  "@documentsFlowStepN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsFlowContinue": "To'ldirishni davom ettirish",
+  "documentsFlowPay": "To'lovga o'tish",
+  "documentsFlowGateShort": "To'lovdan keyin advokatlarga yuboriladi",
+  "documentsFlowPendingShort": "Tasdiqlangach hujjat tayyorlanadi",
+  "documentsFlowGeneratingShort": "Tayyor bo'lishi bilan shu yerda ochiladi",
+  "documentsFlowLawyerWaitShort": "Ishni birinchi bo'sh advokat oladi",
+  "documentsFlowClaimedShort": "Advokat hujjatingizni tayyorlamoqda",
+  "documentsFlowClosedShort": "Kerak bo'lsa, hujjatni katalogdan qaytadan tanlang",
+  "documentsFlowEmptyMode": "Bu turdagi hujjat hozircha yo'q",
+  "documentsFlowEmptyModeText": "Boshqa turni tanlang yoki katalogdan yangi hujjat tayyorlang.",
+  "documentsFlowFilterLabel": "Tayyorlash usuli",
+  "documentsFlowReadyAt": "Tayyor · {date}",
+  "@documentsFlowReadyAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsRequestTitle": "Hujjat",
+  "documentsRequestCreatedAt": "Yaratildi: {date}",
+  "@documentsRequestCreatedAt": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsRequestFilled": "{percent}% to'ldirildi",
+  "@documentsRequestFilled": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsRequestLeft": "{n} ta majburiy maydon qoldi",
+  "@documentsRequestLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsRequestPlanTitle": "Hujjatni yaratish uchun tarif kerak",
+  "documentsRequestPlanText": "«Shaxsiy advokat» tarifida hujjatni o'zingiz to'ldirib, tayyor faylni olasiz.",
+  "documentsRequestPlanAction": "Tarifni tanlash",
+  "documentsRequestGateRow": "Advokat tekshiruvi to'lovi",
+  "documentsDoneView": "Hujjatni ko'rish",
+  "documentsDateDay": "Kun",
+  "documentsDateMonth": "Oy",
+  "documentsDateYear": "Yil",
+  "documentsDateMonths": "Yanvar,Fevral,Mart,Aprel,May,Iyun,Iyul,Avgust,Sentabr,Oktabr,Noyabr,Dekabr",
+  "documentsCategoriesTitle": "Yo'nalishlar",
+  "documentsQuestionsN": "{n} ta savol",
+  "@documentsQuestionsN": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "documentsPreviewExpand": "To'liq ko'rish",
+  "documentsShare": "Ulashish",
+  "documentsShareFailed": "Ulashish oynasini ochib bo'lmadi.",
+  "documentsReviewOpenSub": "Navbatchi advokat hujjatingizni ko'rib chiqadi",
+  "documentsViewerOpen": "Hujjatni ko'rish",
+  "documentsViewerCaption": "To'liq namuna · {pages} · bepul",
+  "@documentsViewerCaption": {
+    "placeholders": {
+      "pages": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsViewerCaptionShort": "To'liq namuna · bepul",
+  "documentsViewerSample": "Namuna",
+  "documentsViewerStartFill": "To'ldirishni boshlash",
+  "documentsTemplateRecommended": "Tavsiya",
+  "documentsTemplateCleanSub": "Word (DOCX) · tarif bilan",
+  "documentsTemplatePlanNeeded": "Tarif kerak",
+  "documentsLawyerSend": "Yuborish",
+  "documentsLawyerNeedLabel": "Nima kerak",
+  "documentsLawyerAlreadySent": "Bu hujjat bo'yicha so'rov allaqachon yuborilgan. Uni «Yuridik hujjatlarim» bo'limida kuzating.",
+  "documentsGatePlanAction": "Tarifni tanlash",
+  "documentsGatePlanTitle": "Hujjat tayyorlash uchun tarif kerak",
+  "documentsGatePlanText": "«Shaxsiy advokat» tarifida hujjatlarni konstruktorda to'ldirib, tayyor faylni olasiz. Hujjatni ko'rish bepul.",
+  "documentsGatePlanFillTitle": "Hujjatni o'zingiz to'ldirish uchun tarif kerak",
+  "documentsGatePlanFillText": "«Shaxsiy advokat» tarifida hujjatni konstruktorda o'zingiz to'ldirib, tayyor faylni olasiz. Hujjatni ko'rish bepul.",
+  "documentsGatePlanLawyerTitle": "Advokat bilan tayyorlash uchun tarif kerak",
+  "documentsGatePlanLawyerText": "«Shaxsiy advokat» tarifida hujjat so'rovini navbatchi advokatga yuborasiz va u hujjatingizni tayyorlab beradi. Hujjatni ko'rish bepul.",
+  "documentsGatePlanCleanTitle": "Shablonni yuklab olish uchun tarif kerak",
+  "documentsGatePlanCleanText": "«Shaxsiy advokat» tarifida toza Word shablonni yuklab olib, o'zingiz to'ldirasiz. Hujjatni ko'rish bepul.",
+  "documentsGatePlanAnswersTitle": "Javoblarni saqlash uchun tarif kerak",
+  "documentsGatePlanAnswersText": "«Shaxsiy advokat» tarifida javoblaringiz saqlanadi va hujjat ulardan yig'iladi.",
+  "documentsGatePlanPaymentTitle": "Hujjatni olish uchun tarif kerak",
+  "documentsGatePlanPaymentText": "«Shaxsiy advokat» tarifida tayyor hujjatni yaratib, yuklab olasiz.",
+  "documentsGatePlanFileTitle": "Faylni olish uchun tarif kerak",
+  "documentsGatePlanFileText": "«Shaxsiy advokat» tarifida tayyor hujjat faylini yuklab olasiz.",
+  "documentsGatePlanLimitTitle": "Tarif limiti tugagan",
+  "documentsGatePlanLimitText": "Tarifingizdagi hujjatlar limiti tugagan. Kattaroq tarifni tanlang yoki limit yangilanishini kuting."
+}

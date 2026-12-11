@@ -1,0 +1,434 @@
+{
+  "paymentsTitle": "Tariflar",
+  "paymentsAiRules": "Tarifni oshirsangiz, darhol ishlaydi va faqat qolgan kunlar uchun farqni to'laysiz.\nTarifni tushirsangiz, joriy davr oxirida o'zgaradi.\nObuna 6 yoki 12 oyga bo'lsa ham, so'rov va tahlillar soni har 30 kunda yangilanadi.",
+  "paymentsOtherTitle": "Boshqa tariflar",
+  "paymentsOtherSubtitle": "Platformadagi qolgan barcha obunalar.",
+  "paymentsPersonalSos": "«Shaxsiy advokat» tarifi bilan shoshilinch yordam ham ochiladi. Tugmani bossangiz, navbatchi advokat siz bilan bog'lanadi.",
+  "paymentsPersonalEmpty": "«Shaxsiy advokat» tariflari hozircha yo'q.",
+  "paymentsTerm": "Muddat",
+  "paymentsTerm1": "1 oy",
+  "paymentsTerm6": "6 oy",
+  "paymentsTerm12": "1 yil",
+  "paymentsUpfront": "Yilni oldindan to'lash",
+  "paymentsPerMonth": "{amount} / oy",
+  "@paymentsPerMonth": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsTotalNote": "{months} oyga jami {total}",
+  "@paymentsTotalNote": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFree": "Bepul",
+  "paymentsCurrent": "Joriy tarif",
+  "paymentsRecommended": "Tavsiya etiladi",
+  "paymentsChoose": "Tarifni tanlash",
+  "paymentsPromoNote": "{title}: {amount} ({was} o'rniga)",
+  "@paymentsPromoNote": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "was": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsPromoTitle": "Aksiya",
+  "paymentsPromoUntil": "{date} gacha amal qiladi",
+  "@paymentsPromoUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsEmptyTitle": "Tariflar hozircha yo'q",
+  "paymentsMyPlan": "Mening tarifim",
+  "paymentsNoPlan": "Faol tarif yo'q",
+  "paymentsNoPlanHint": "Hozirda hech qanday tarif ulanmagan.",
+  "paymentsMyPlanError": "Joriy tarif ma'lumotini yuklab bo'lmadi.",
+  "paymentsRenewTitle": "Yangilanish",
+  "paymentsRenewOn": "Avtomatik yangilanadi",
+  "paymentsRenewOff": "Yangilanish o'chirilgan",
+  "paymentsRenewNextOn": "Keyingi to'lov {date}. Istalgan vaqtda bekor qilishingiz mumkin, to'langan davr saqlanadi.",
+  "@paymentsRenewNextOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsRenewNext": "Istalgan vaqtda bekor qilishingiz mumkin, to'langan davr saqlanadi.",
+  "paymentsRenewEndsOn": "Tarif {date} kuni tugaydi, qayta to'lov olinmaydi.",
+  "@paymentsRenewEndsOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsRenewEnds": "Tarif to'langan davr oxirida tugaydi, qayta to'lov olinmaydi.",
+  "paymentsCancelButton": "Obunani bekor qilish",
+  "paymentsCancelTitle": "Obuna bekor qilinsinmi?",
+  "paymentsCancelTextUntil": "Avtomatik yangilanish o'chadi. Tarif {date} gacha ishlaydi, boshqa to'lov olinmaydi.",
+  "@paymentsCancelTextUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsCancelText": "Avtomatik yangilanish o'chadi. Tarif to'langan davr oxirigacha ishlaydi, boshqa to'lov olinmaydi.",
+  "paymentsCancelConfirm": "Obunani bekor qilish",
+  "paymentsCancelKeep": "Obunani qoldirish",
+  "paymentsCancelDoneUntil": "Obuna bekor qilindi va yangilanmaydi. Tarif {date} gacha ishlaydi.",
+  "@paymentsCancelDoneUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsCancelDone": "Obuna bekor qilindi va yangilanmaydi. Tarif to'langan davr oxirigacha ishlaydi.",
+  "paymentsUsageUnavailable": "Mavjud emas",
+  "paymentsUsageUnlimited": "Cheksiz",
+  "paymentsUsageLimited": "Cheklangan",
+  "paymentsUsageUsed": "{used} / {limit} ishlatildi",
+  "@paymentsUsageUsed": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsUsageRemaining": "{count} ta qoldi",
+  "@paymentsUsageRemaining": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsResetsEvery30": "Har 30 kunda yangilanadi",
+  "paymentsResetsNext": "Har 30 kunda yangilanadi · keyingisi {date}",
+  "@paymentsResetsNext": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFeatureOther": "Boshqa imkoniyat",
+  "paymentsFeatureAiRequests": "AI so'rovlari",
+  "paymentsFeatureDocAnalysis": "Hujjat tahlili",
+  "paymentsFeatureHistoryDays": "Tarixni saqlash",
+  "paymentsFeatureExport": "Eksport",
+  "paymentsFeatureCaseLawSearch": "Sud amaliyotini qidirish",
+  "paymentsFeatureManualDocumentTemplates": "Hujjat shablonlari",
+  "paymentsFeatureTemplateDownload": "Shablonni yuklab olish",
+  "paymentsFeatureManualDocumentFill": "Advokat bilan hujjat to'ldirish",
+  "paymentsFeatureManualDocuments": "Qo'lda tayyorlanadigan hujjatlar",
+  "paymentsHistoryTitle": "To'lovlar tarixi",
+  "paymentsHistoryEmpty": "To'lovlar tarixi yo'q",
+  "paymentsHistoryEmptyText": "Hisob-fakturalaringiz shu yerda ko'rinadi.",
+  "paymentsStatusPaid": "To'langan",
+  "paymentsStatusPending": "Kutilmoqda",
+  "paymentsStatusFailed": "Muvaffaqiyatsiz",
+  "paymentsStatusCancelled": "Bekor qilingan",
+  "paymentsStatusRefunded": "Qaytarilgan",
+  "paymentsStatusPartiallyRefunded": "Qisman qaytarildi",
+  "paymentsStatusLapsed": "Muddati o'tdi",
+  "paymentsCheckoutTitle": "To'lovdan oldin tekshiring",
+  "paymentsTermsPlan": "Tarif",
+  "paymentsTermsPeriod": "Muddat",
+  "paymentsPeriodMonthly": "Oylik",
+  "paymentsPeriodSixMonth": "6 oy",
+  "paymentsPeriodYearly": "Yillik",
+  "paymentsPeriodPrepaidYearly": "Yillik (oldindan)",
+  "paymentsPayNow": "Hozir to'lanadi",
+  "paymentsNoFees": "Bu to'liq summa: Tezkor Himoya unga hech qanday qo'shimcha to'lov yoki komissiya qo'shmaydi.",
+  "paymentsPromoRenew": "Aksiya narxi faqat birinchi davr uchun. Keyingi davrlar: {amount}.",
+  "@paymentsPromoRenew": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsRenewLabel": "Avtomatik yangilansin",
+  "paymentsEvery": "{months, plural, =1{har oy} other{har {months} oyda}}",
+  "@paymentsEvery": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsRenewOnText": "Tarif siz o'chirmaguningizcha {every} {amount}dan avtomatik yangilanadi. Uni «Mening tarifim»da bitta tugma bilan o'chirasiz. To'langan davr saqlanadi.",
+  "@paymentsRenewOnText": {
+    "placeholders": {
+      "every": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsRenewOffText": "Avtomatik yangilanmaydi: tarif {months, plural, other{{months} oydan}} keyin tugaydi, boshqa to'lov olinmaydi.",
+  "@paymentsRenewOffText": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsReadFirst": "To'lovdan oldin o'qing:",
+  "paymentsRefundRules": "To'lov va qaytarish qoidalari",
+  "paymentsTermsOfUse": "Foydalanish shartlari",
+  "paymentsPay": "{amount} to'lash",
+  "@paymentsPay": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFreePlan": "Bu tarif bepul.",
+  "paymentsInvoiceTitle": "To'lov yaratildi",
+  "paymentsInvoiceAmount": "To'lov summasi",
+  "paymentsInvoiceStatus": "Holati",
+  "paymentsWaitingTitle": "To'lov tasdiqlanmoqda…",
+  "paymentsWaitingText": "Provayder to'lovni tasdiqlashi bilan tarif faollashadi. Odatda bir necha soniya oladi.",
+  "paymentsPaidTitle": "To'lov tasdiqlandi",
+  "paymentsPaidText": "Tarif ishga tushdi. Imkoniyatlaridan hoziroq foydalanishingiz mumkin.",
+  "paymentsFailedTitle": "To'lov o'tmadi",
+  "paymentsFailedText": "Pul yechilmadi. Boshqa karta bilan qayta urinib ko'ring.",
+  "paymentsGoneTitle": "To'lov topilmadi",
+  "paymentsGoneText": "Bu to'lov endi mavjud emas. Tariflar sahifasidan qayta urinib ko'ring.",
+  "paymentsBackToPlans": "Tariflarga qaytish",
+  "paymentsTgPeriodRefused": "Bu tarif tanlangan muddatga sotilmaydi. Mavjud muddatlardan birini tanlang.",
+  "paymentsMethodTitle": "To'lov usuli",
+  "paymentsMethodOnline": "To'lov sahifasi brauzerda ochiladi",
+  "paymentsFamilyLabel": "Tarif turi",
+  "paymentsFamilyPersonal": "Shaxsiy advokat",
+  "paymentsFamilyAi": "TH AI",
+  "paymentsShowcaseLabel": "Tarif imkoniyatlari",
+  "paymentsShowcasePage": "{count} tadan {index}-si",
+  "@paymentsShowcasePage": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsCapSosTitle": "Shoshilinch yordam bir tugmada",
+  "paymentsCapSosText": "Hibsga olinganda, politsiya chaqirganda yoki tintuvda navbatchi advokatga darhol ulanasiz.",
+  "paymentsCapConsultTitle": "Advokat bilan cheksiz konsultatsiya",
+  "paymentsCapConsultText": "Yangi masalalar bo'yicha 30 daqiqalik konsultatsiyalar soni cheklanmaydi.",
+  "paymentsCapReviewTitle": "Hujjatingizni advokat tekshiradi",
+  "paymentsCapReviewText": "Shartnoma va muhim hujjatlar: Standard'da 10, Premium'da 25 sahifagacha.",
+  "paymentsCapTemplatesTitle": "200+ tayyor hujjat shabloni",
+  "paymentsCapTemplatesText": "Ariza, shartnoma va da'volarni to'ldirib, yuklab oling.",
+  "paymentsCapFamilyTitle": "Oilangiz ham himoyada",
+  "paymentsCapFamilyText": "Standard'da turmush o'rtog'ingiz, Premium'da ota-onangiz va qaramog'ingizdagi farzandlar ham himoyada.",
+  "paymentsCapAiTitle": "TH AI istalgan vaqtda javob beradi",
+  "paymentsCapAiText": "Vaziyatingizni oddiy so'zlar bilan yozing. Javob O'zbekiston qonunlariga asoslanadi.",
+  "paymentsCapAiAnswerTitle": "Qonun moddalari bilan javob",
+  "paymentsCapAiAnswerText": "Javoblarda tegishli moddalar va manbalar ko'rsatiladi.",
+  "paymentsCapAiTemplatesTitle": "Premium: shablonlar va PDF/DOCX eksport",
+  "paymentsCapAiTemplatesText": "Tayyor hujjat shablonlarini to'ldirib, faylni yuklab olasiz.",
+  "paymentsIncludesTitle": "{plan} tarifiga nimalar kiradi",
+  "@paymentsIncludesTitle": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsManage": "Tarifni boshqarish",
+  "paymentsNextCharge": "Keyingi to'lov · {date}",
+  "@paymentsNextCharge": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsActiveUntil": "{date} gacha faol",
+  "@paymentsActiveUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFreeNoPay": "To'lov talab qilinmaydi",
+  "paymentsCurrentPlanLine": "Joriy tarifingiz: {plan}",
+  "@paymentsCurrentPlanLine": {
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsContractVersion": "{n}-versiya",
+  "@paymentsContractVersion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsContractFixed": "Shartlar joriy davr uchun qayd etilgan: tarif keyin o'zgarsa ham, ular yangilanishgacha o'zgarmaydi.",
+  "paymentsContractChangedTitle": "Tarif shartlari o'zgardi",
+  "paymentsContractChangedText": "Keyingi to'lovdan boshlab yangi shartlar amal qiladi. Davom etish uchun ularga roziligingizni bering.",
+  "paymentsContractNextTerms": "Yangi shartlar",
+  "paymentsContractNextVersion": "Yangi shartlar ({n}-versiya)",
+  "@paymentsContractNextVersion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsContractPriceOf": "Narx · {period}",
+  "@paymentsContractPriceOf": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsContractPrice": "Narx",
+  "paymentsContractConsent": "Yangi shartlarga roziman",
+  "paymentsContractConsentDone": "Rahmat! Yangi shartlar keyingi davrdan qo'llanadi.",
+  "paymentsContractConsentFailed": "Rozilikni yuborib bo'lmadi. Qayta urinib ko'ring.",
+  "paymentsContractStop": "Yangilamaslik",
+  "paymentsContractStopDone": "Avtomatik yangilanish o'chirildi: obuna joriy davr oxirigacha eski shartlarda ishlaydi.",
+  "paymentsContractStopFailed": "O'zgartirib bo'lmadi. Qayta urinib ko'ring.",
+  "paymentsContractAgreed": "Siz yangi shartlarga rozilik bergansiz. Ular keyingi uzaytirishdan boshlanadi.",
+  "paymentsContractAgreedOn": "Siz {date} kuni yangi shartlarga rozilik bergansiz. Ular keyingi uzaytirishdan boshlanadi.",
+  "@paymentsContractAgreedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsContractTermUnavailable": "Mavjud emas",
+  "paymentsContractTermUnlimited": "Cheklovsiz",
+  "paymentsContractTermLimited": "Cheklangan",
+  "paymentsContractTermLimitedN": "{period} {n} ta",
+  "@paymentsContractTermLimitedN": {
+    "placeholders": {
+      "period": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "paymentsContractPerDay": "kuniga",
+  "paymentsContractPerWeek": "haftasiga",
+  "paymentsContractPerMonth": "oyiga",
+  "paymentsContractPerBilling": "to'lov davrida",
+  "paymentsContractPerYear": "yiliga",
+  "paymentsContractPer30Days": "30 kunda",
+  "paymentsContractPerOther": "davrda",
+  "paymentsAutopayTitle": "Avtomatik to'lov",
+  "paymentsAutopaySub": "Tarif to'lovi har oy ulangan kartadan avtomatik yechiladi. Shunda tarif uzilib qolmaydi.",
+  "paymentsAutopayCurrent": "Joriy tarif",
+  "paymentsAutopayNone": "Faol tarif yo'q",
+  "paymentsAutopayNoneHint": "Hozirda hech qanday tarif ulanmagan.",
+  "paymentsAutopayNext": "Keyingi to'lov sanasi",
+  "paymentsAutopayNextEmpty": "Tarif ulanganidan so'ng ko'rsatiladi.",
+  "paymentsAutopayCard": "Ulangan karta",
+  "paymentsAutopayNoCard": "Karta ulanmagan",
+  "paymentsAutopayNoCardHint": "To'lovlar uchun karta qo'shing.",
+  "paymentsAutopayToggle": "Har oy avtomatik to'lash",
+  "paymentsAutopayOn": "Yoqilgan",
+  "paymentsAutopayOff": "O'chirilgan",
+  "paymentsAutopayNoSubscription": "Avtomatik to'lov tarif tanlanganda to'lov sahifasida yoqiladi.",
+  "paymentsAutopayBind": "Kartani ulash",
+  "paymentsAutopaySafe": "Bu yerda pul yechilmaydi, faqat sozlama saqlanadi. Karta raqami to'liq saqlanmaydi.",
+  "paymentsAutopaySaved": "Sozlama saqlandi.",
+  "paymentsAutopaySaveError": "Sozlamani saqlab bo'lmadi.",
+  "paymentsAutopayCardsError": "Kartalarni yuklab bo'lmadi.",
+  "paymentsBindTitle": "Kartani ulash",
+  "paymentsBindNote": "Karta profilingizda saqlanadi: faqat turi, oxirgi 4 raqami va muddati. To'liq raqam va CVV so'ralmaydi, pul yechilmaydi.",
+  "paymentsBindBrand": "Karta turi",
+  "paymentsBindLast4": "Oxirgi 4 raqam",
+  "paymentsBindLast4Invalid": "Kartaning oxirgi 4 raqamini kiriting",
+  "paymentsBindExpires": "Amal qilish muddati (ixtiyoriy)",
+  "paymentsBindExpiresFormat": "Muddatni MM/YY ko'rinishida yozing",
+  "paymentsBindExpiresPast": "Kartaning muddati o'tgan",
+  "paymentsBindSave": "Saqlash",
+  "paymentsBindSaved": "Karta ulandi",
+  "paymentsBindFailed": "Kartani saqlab bo'lmadi. Qayta urinib ko'ring.",
+  "paymentsBindLast4Hint": "Kartangizning oxirgi 4 raqami",
+  "paymentsActivatedTitle": "Tarif faollashdi",
+  "paymentsActivatedText": "To'lov talab qilinmadi. Tarif imkoniyatlaridan hoziroq foydalanishingiz mumkin.",
+  "paymentsInvoiceMissing": "To'lov yaratilmadi. Qayta urinib ko'ring yoki yordam xizmatiga yozing.",
+  "paymentsProviderOff": "{name} orqali to'lov hozir ishlamayapti.",
+  "@paymentsProviderOff": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsProviderOffAny": "To'lov tizimi hozir ishlamayapti.",
+  "paymentsProviderOffOther": "Boshqa usul bilan to'lashingiz mumkin.",
+  "paymentsProviderOffHelp": "Birozdan keyin qayta urinib ko'ring yoki yordam xizmatiga yozing.",
+  "paymentsPayVia": "{name} orqali to'lash",
+  "@paymentsPayVia": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFamilyCovered": "Siz bu tarifga oila a'zosi sifatida ulangansiz. Tarifni uning egasi boshqaradi.",
+  "paymentsFamilyCoveredUntil": "Tarif {date} gacha amal qiladi.",
+  "@paymentsFamilyCoveredUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentsFeatureSosMinutes": "Shoshilinch yordam daqiqalari",
+  "paymentsMinutesUsage": "{used} / {limit} daqiqa ishlatildi",
+  "@paymentsMinutesUsage": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  }
+}

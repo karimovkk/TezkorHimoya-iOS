@@ -1,0 +1,23 @@
+{
+  "liveSttDictate": "Dictate",
+  "liveSttLanguage": "Dictation language",
+  "liveSttListening": "Speak…",
+  "liveSttFinishing": "Turning speech into text…",
+  "liveSttDone": "Done",
+  "liveSttCancel": "Cancel",
+  "liveSttShort": "Hold the button and speak",
+  "liveSttEmpty": "No speech heard. Please say it again, more clearly.",
+  "liveSttIncomplete": "Part of the speech wasn't written. Check and complete the text.",
+  "liveSttMaxDuration": "{minutes} minutes passed, dictation stopped. Tap again to continue.",
+  "liveSttLost": "The connection dropped. Check the text and continue.",
+  "liveSttBusy": "Dictation is busy right now. Please try again shortly.",
+  "liveSttRateSeconds": "Too many attempts. Try again in {seconds} s.",
+  "liveSttRateMinutes": "Too many attempts. Try again in {minutes} min.",
+  "liveSttDuplicate": "Dictation is open on another device. Finish it there first.",
+  "liveSttInCall": "You can't dictate during a call",
+  "liveSttMicBusy": "The microphone is busy. Please try again shortly.",
+  "liveSttFailed": "Couldn't turn speech into text. Please try again.",
+  "liveSttSaveFailed": "Couldn't save the language. Please try again.",
+  "liveSttLanguageA11y": "Dictation language: {name}",
+  "liveSttMicDenied": "To dictate text, allow Tezkor Himoya to use the microphone in your phone settings."
+}

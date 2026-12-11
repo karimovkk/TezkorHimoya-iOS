@@ -1,0 +1,13 @@
+{
+  "profilePanelEdit": "Tahrirlash",
+  "profilePanelShare": "Ulashish",
+  "profilePanelSettings": "Sozlamalar",
+  "profilePanelShareText": "Tezkor Himoya'dagi profilim: {url}",
+  "@profilePanelShareText": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  }
+}

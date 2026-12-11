@@ -1,0 +1,10 @@
+{
+  "lawyerProfileNew": "Новый",
+  "lawyerProfileAreas": "Направления",
+  "lawyerProfilePlace": "Регион",
+  "lawyerProfileLanguages": "Языки",
+  "lawyerProfileOrganization": "Организация",
+  "lawyerProfileVerifiedText": "Прошёл 4-этапную проверку",
+  "lawyerProfileFactA11y": "{label}: {value}",
+  "lawyerProfileRatingA11y": "Рейтинг {rating}, {reviews}"
+}

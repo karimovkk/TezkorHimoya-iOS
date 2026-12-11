@@ -1,0 +1,456 @@
+{
+  "profileTitle": "Profil",
+  "profilePhotoUpdated": "Profil rasmi yangilandi.",
+  "profileMyId": "Mening ID",
+  "profileEmailMissing": "Email kiritilmagan",
+  "profileNotSet": "Kiritilmagan",
+  "profileLoadError": "Profilni yuklab bo'lmadi",
+  "profileMenuPersonal": "Shaxsiy ma'lumotlar",
+  "profileMenuLanguage": "Til va mavzu",
+  "profileMenuOtpChannel": "Tasdiqlash kodlari",
+  "profileMenuSessions": "Faol qurilmalar",
+  "profileMenuNotifications": "Xabarnoma sozlamalari",
+  "profileMenuLegal": "Huquqiy hujjatlar",
+  "profileMenuPlans": "Tariflar",
+  "profileMenuOrders": "Xizmat buyurtmalarim",
+  "profileMenuDocumentRequests": "Yuridik hujjatlarim",
+  "profileMenuUrgentRequests": "Tezkor Advokat so'rovlarim",
+  "profileMenuFamily": "Oila a'zolari",
+  "profileMenuCards": "To'lov usullari",
+  "profileMenuReferrals": "Do'stni taklif qilish",
+  "profileMenuReviews": "Baholash va sharhlar",
+  "profileTfaOff": "O'chirilgan",
+  "profileSignOut": "Chiqish",
+  "profileSignOutTitle": "Hisobdan chiqasizmi?",
+  "profileSignOutText": "Qayta kirish uchun telefon raqamingiz va parolingiz kerak bo'ladi.",
+  "profileStatusExpired": "Muddati o'tdi",
+  "profileDataDownloadTitle": "Ma'lumotlarimni yuklab olish",
+  "profileEditTitle": "Profilni tahrirlash",
+  "profileName": "Ism",
+  "profileNamePh": "Ismingiz",
+  "profileEmail": "Email",
+  "profileEmailPh": "you@email.com",
+  "profilePhone": "Telefon",
+  "profilePhotoHint": "JPG yoki PNG, 512×512 gacha",
+  "profilePhotoRemove": "Rasmni olib tashlash",
+  "profilePhotoFailed": "Rasmni o'qib bo'lmadi. Boshqa rasm tanlang.",
+  "profileNameShort": "Kamida 2 ta harf kiriting",
+  "profileEmailInvalid": "Email noto'g'ri, masalan: ism@mail.uz",
+  "profileSaved": "Saqlandi.",
+  "profileSaveFailed": "Saqlab bo'lmadi",
+  "profileRemoveFailed": "O'chirib bo'lmadi",
+  "profileLanguageSection": "Ilova tili",
+  "profileThemeSection": "Mavzu",
+  "profileThemeSystem": "Qurilma bo'yicha",
+  "profileThemeLight": "Yorug'",
+  "profileThemeDark": "Qorong'i",
+  "profileTfaTitle": "Ikki bosqichli himoya (2FA)",
+  "profileTfaDesc": "Har kirishda tasdiq kodi siz tanlagan usulda keladi: Telegram bot, SMS, Telegram Verification Codes yoki Authenticator ilova. Shunda hisobingiz xavfsizroq bo'ladi.",
+  "profileTfaEnabledBadge": "Yoqilgan",
+  "profileTfaCurrentMethod": "Joriy usul",
+  "profileTfaMethodTotp": "Authenticator ilova",
+  "profileTfaMethodTotpText": "Kod Authenticator ilovasida (Google/Microsoft Authenticator) har 30 soniyada yangilanadi.",
+  "profileTfaMethodCode": "Bir martalik kod",
+  "profileTfaMethodCodeText": "Har kirishda 6 xonali kod «Tasdiqlash kodlari» bo'limida tanlangan usulda yuboriladi.",
+  "profileTfaMandatory": "Sizning rolingiz uchun ikki bosqichli himoya majburiy. Uni o'chirib bo'lmaydi.",
+  "profileTfaMandatoryEnable": "Sizning rolingiz uchun ikki bosqichli himoya majburiy. Uni hozir yoqing: Authenticator ilova yoki bir martalik kod orqali.",
+  "profileTfaSwitchToTotp": "Authenticator ilovaga o'tish",
+  "profileTfaDisable": "O'chirish",
+  "profileTfaDisableTitle": "2FA o'chirilsinmi?",
+  "profileTfaDisableText": "Kirishda faqat parol so'raladi.",
+  "profileTfaEnabled": "2FA yoqildi.",
+  "profileTfaDisabled": "2FA o'chirildi.",
+  "profileTfaErrStart": "Amalni bajarib bo'lmadi. Qayta urining.",
+  "profileTfaErrVerify": "Kod noto'g'ri yoki muddati o'tgan. Qayta urining.",
+  "profileTfaCodeLabel": "Sizga yuborilgan kod",
+  "profileTfaTotpSetupTitle": "Authenticator ilovasini ulash",
+  "profileTfaScanHint": "QR kodni Google Authenticator, Authy yoki shunga o'xshash ilovada skanerlang, so'ng 6 xonali kodni kiriting.",
+  "profileTfaSecretLabel": "Yoki kalitni qo'lda kiriting",
+  "profileTfaTotpCodeLabel": "Ilovadagi 6 xonali kod",
+  "profileTfaOpenInApp": "Authenticator ilovasida ochish",
+  "profileTfaQrUnavailable": "QR kodni ko'rsatib bo'lmadi. Kalitni qo'lda kiriting yoki ilovada oching.",
+  "profileTfaVerify": "Tasdiqlash",
+  "profileOtpExpiresIn": "Kod yana {time} amal qiladi",
+  "@profileOtpExpiresIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpExpired": "Kod muddati tugadi. Yangisini so'rang.",
+  "profileOtpBlockedFor": "Kodni {time} dan keyin qayta kiritish mumkin.",
+  "@profileOtpBlockedFor": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpResend": "Kodni qayta yuborish",
+  "profileOtpResendIn": "Qayta yuborish: {time}",
+  "@profileOtpResendIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpResent": "Yangi kod yuborildi. Oldingi kod endi amal qilmaydi.",
+  "profileOtpResendError": "Kodni qayta yuborib bo'lmadi. Birozdan so'ng urinib ko'ring.",
+  "profileOtpNewCode": "Yangi kod olish",
+  "profileOtpChannelDesc": "Kirish, 2FA va muhim amallar uchun kodlar qaysi usulda kelishini tanlang. Yangi usul shu usulda kelgan kodni tasdiqlaganingizdan keyingina yoqiladi.",
+  "profileOtpChannelCurrent": "Joriy usul",
+  "profileOtpChannelChoose": "Usullar",
+  "profileOtpChannelCurrentBadge": "Joriy",
+  "profileOtpChannelDefaultBadge": "Standart",
+  "profileOtpChannelPickOther": "O'zgartirish uchun boshqa usulni tanlang.",
+  "profileOtpChannelSend": "Tasdiqlash kodini yuborish",
+  "profileOtpChannelModalTitle": "Yangi usulni tasdiqlang",
+  "profileOtpChannelCodeLabel": "Tasdiqlash kodi",
+  "profileOtpChannelConfirm": "Tasdiqlash",
+  "profileOtpChannelSuccessTitle": "Usul o'zgartirildi",
+  "profileOtpChannelSuccess": "Endi tasdiqlash kodlari {method} orqali keladi.",
+  "@profileOtpChannelSuccess": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpChannelIncorrect": "Kod noto'g'ri yoki muddati o'tgan. Qayta urinib ko'ring.",
+  "profileOtpChannelNotFound": "Bu tasdiqlash so'rovi topilmadi yoki allaqachon ishlatilgan. Yangi kod so'rang.",
+  "profileOtpChannelInvalid": "Bu usulni tanlab bo'lmaydi. Boshqa usulni tanlang.",
+  "profileOtpChannelSessionExpired": "Sessiya muddati tugadi. Qaytadan kiring.",
+  "profileOtpChannelError": "Amalni bajarib bo'lmadi. Qayta urining.",
+  "profileOtpChannelNoOther": "Hozircha boshqa usul mavjud emas.",
+  "profileOtpChannelUnavailable": "{method} orqali kod yuborib bo'lmadi. Bu usul vaqtincha ishlamayapti. Boshqa usulni tanlang yoki birozdan so'ng qayta urining.",
+  "@profileOtpChannelUnavailable": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpChannelOpenBot": "Telegram botni ochish",
+  "profileOtpChannelMissing": "Bu sozlamani ochib bo'lmadi.",
+  "profileOtpMethodTelegramBot": "Tezkor Himoya Telegram boti",
+  "profileOtpMethodTelegramBotDesc": "Kod Tezkor Himoya Verification Codes Telegram botidan keladi.",
+  "profileOtpMethodSms": "SMS",
+  "profileOtpMethodSmsDesc": "Kod shu telefon raqamiga SMS bo'lib keladi.",
+  "profileOtpMethodGateway": "Telegram Verification Codes",
+  "profileOtpMethodGatewayDesc": "Kod Telegramning rasmiy tasdiqlash xizmati orqali keladi.",
+  "profileOtpSentTelegramBot": "Kod Tezkor Himoya Telegram botiga yuborildi. Botni oching va kelgan 6 xonali kodni kiriting.",
+  "profileOtpSentSms": "Kod {phone} raqamiga SMS orqali yuborildi.",
+  "@profileOtpSentSms": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "profileOtpSentGateway": "Kod {phone} raqamiga Telegram Verification Codes orqali yuborildi.",
+  "@profileOtpSentGateway": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "profileSessionsEmpty": "Faol qurilmalar yo'q.",
+  "profileSessionDevice": "Qurilma",
+  "profileSessionThisDevice": "Shu qurilma",
+  "profileSessionRevoke": "Chiqarish",
+  "profileSessionRevokeTitle": "Qurilmani hisobdan chiqarasizmi?",
+  "profileSessionRevokeText": "Shu qurilmadagi hamma kirishlar yopiladi.",
+  "profileSessionRevokeCurrentText": "Bu siz hozir foydalanayotgan qurilma. Yakunlasangiz, hisobdan chiqasiz.",
+  "profileSessionRevokeFailed": "Qurilmani chiqarib bo'lmadi",
+  "profileFamilyAdd": "Oila a'zosini qo'shish",
+  "profileFamilyEmpty": "Oila a'zolari qo'shilmagan",
+  "profileFamilyEmptyText": "Oila a'zosini qo'shsangiz, faol tarifingizdan birga foydalanishingiz mumkin.",
+  "profileFamilyShareNote": "Faol tarifingiz bo'lsa, ruxsat berilgan oila a'zolari undan foydalanishi mumkin.",
+  "profileFamilyPlanRequired": "Buning uchun avval faol tarif sotib olishingiz kerak.",
+  "profileFamilyShare": "Ruxsat berish",
+  "profileFamilyShared": "Ruxsat berilgan",
+  "profileFamilyShareFailed": "Ruxsatni o'zgartirib bo'lmadi",
+  "profileFamilyRemoveTitle": "Oila a'zosini o'chirasizmi?",
+  "profileFamilyRemoveText": "{name} ro'yxatdan olib tashlanadi va tarifingizdan foydalana olmaydi.",
+  "@profileFamilyRemoveText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "profileFamilyMemberName": "F.I.Sh.",
+  "profileFamilyMemberPhone": "Telefon",
+  "profileFamilyRelation": "Aloqadorlik",
+  "profileFamilyRelationPh": "Turmush o'rtoq, farzand…",
+  "profileChoosePlan": "Tarif tanlash",
+  "profileCardsAdd": "Karta qo'shish",
+  "profileCardsEmpty": "Saqlangan kartalar yo'q.",
+  "profileCardsEmptyText": "Karta saqlasangiz, to'lovlar tezroq amalga oshadi.",
+  "profileCardDefault": "Asosiy",
+  "profileCardFallback": "Karta",
+  "profileCardBrand": "Karta turi",
+  "profileCardLast4": "Oxirgi 4 raqam",
+  "profileCardLast4Invalid": "Kartaning oxirgi 4 raqamini kiriting",
+  "profileCardExpires": "Amal muddati",
+  "profileCardExpiresFormat": "Muddatni MM/YY ko'rinishida kiriting, masalan 08/28",
+  "profileCardExpiresPast": "Bu kartaning muddati o'tib ketgan",
+  "profileCardRemoveTitle": "Kartani o'chirasizmi?",
+  "profileCardRemoveText": "{card} saqlangan kartalar ro'yxatidan olib tashlanadi.",
+  "@profileCardRemoveText": {
+    "placeholders": {
+      "card": {
+        "type": "String"
+      }
+    }
+  },
+  "profileReferralsBanner": "Do'stlaringizni Tezkor Himoyaga taklif qiling",
+  "profileReferralsSubtitle": "Har bir do'stingiz uchun bonus. 5 ta va undan ortiq do'stingiz obuna bo'lsa, obunangizga 5% gacha chegirma.",
+  "profileReferralsCode": "Taklif kodingiz",
+  "profileReferralsLink": "Havola",
+  "profileReferralsShare": "Ulashish",
+  "profileReferralsShareText": "Tezkor Himoya orqali ishonchli yuridik yordam oling. Mening havolam orqali qo'shiling:",
+  "profileReferralsShareCopied": "Taklif matni va havola nusxalandi. Ularni do'stingizga yuboring.",
+  "profileReferralsInvited": "Taklif qilingan",
+  "profileReferralsJoined": "Qo'shilgan",
+  "profileReferralsReward": "Bonus (so'm)",
+  "profileReferralsGoalTitle": "Referal chegirmasi",
+  "profileReferralsGoalMeta": "{joined} / {goal} do'st obuna bo'ldi",
+  "@profileReferralsGoalMeta": {
+    "placeholders": {
+      "joined": {
+        "type": "int"
+      },
+      "goal": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsGoalOn": "{percent}% faol",
+  "@profileReferralsGoalOn": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsDiscountActive": "Taklif uchun {percent}% chegirma faol. U obunangizga avtomatik qo'llaniladi.",
+  "@profileReferralsDiscountActive": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsDiscountProgress": "Yana {remaining} ta do'st obuna bo'lsa, {percent}% referral chegirmasi ochiladi.",
+  "@profileReferralsDiscountProgress": {
+    "placeholders": {
+      "remaining": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsHowTitle": "Qanday ishlaydi",
+  "profileReferralsHowSub": "Uch qadamdan keyin ikkalangiz ham bonus olasiz.",
+  "profileReferralsStep1": "Havolangizni do'stlaringizga yuboring.",
+  "profileReferralsStep2": "Ular ro'yxatdan o'tib, birinchi xizmatdan foydalanadi.",
+  "profileReferralsStep3": "Ikkalangiz ham bonus olasiz.",
+  "profileReferralsInvitesTitle": "Takliflaringiz",
+  "profileReferralsEmptyTitle": "Hali takliflar yo'q",
+  "profileReferralsEmptyText": "Havolangizni ulashing. Taklif qilgan do'stlaringiz shu yerda ko'rinadi.",
+  "profileReferralsStatusInvited": "Taklif qilingan",
+  "profileReferralsStatusJoined": "Qo'shilgan",
+  "profileReferralsStatusRewarded": "Bonus berilgan",
+  "profileReferralsQrHint": "Skanerlang yoki do'stingizga ko'rsating",
+  "profileReviewsPendingTitle": "Baholanmagan ishlar",
+  "profileReviewsPendingLead": "Yakunlangan ishlaringizni baholang.",
+  "profileReviewsRate": "Baholash",
+  "profileReviewsMineTitle": "Mening sharhlarim",
+  "profileReviewsEmpty": "Baholanmagan ish yo'q. Ish yakunlangach shu yerda ko'rinadi.",
+  "profileReviewsNoPending": "Baholanmagan ish yo'q",
+  "profileReviewsNoMine": "Qoldirgan sharhlaringiz shu yerda ko'rinadi.",
+  "profileReviewsModalTitle": "Ishni baholash",
+  "profileReviewsRatingLabel": "Bahoyingiz",
+  "profileReviewsCommentLabel": "Izoh",
+  "profileReviewsCommentPh": "Tajribangiz haqida yozing…",
+  "profileReviewsThanks": "Sharhingiz uchun rahmat!",
+  "profileReviewsSendFailed": "Bahoni yuborib bo'lmadi",
+  "profileRating1": "Juda yomon",
+  "profileRating2": "Yomon",
+  "profileRating3": "O'rtacha",
+  "profileRating4": "Yaxshi",
+  "profileRating5": "A'lo",
+  "profileRatingStar": "{n} yulduz",
+  "@profileRatingStar": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "profileAppVersion": "Versiya {version}",
+  "@profileAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "profilePlanCurrent": "Joriy tarif",
+  "profilePlanUntil": "{date} gacha",
+  "@profilePlanUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "profilePhotoChange": "Rasmni almashtirish",
+  "profilePhotoAdd": "Rasm qo'shish",
+  "profilePhoneHint": "Telefon raqami hisobingizga bog'langan. Uni o'zgartirib bo'lmaydi.",
+  "profileCardsSafeNote": "Faqat karta turi, oxirgi 4 raqami va muddati saqlanadi. To'liq raqam va CVV hech qachon so'ralmaydi.",
+  "profileSessionsHint": "Notanish qurilmani ko'rsangiz, uni darhol chiqaring.",
+  "profileTfaChooseMethod": "Usulni tanlang",
+  "profileTfaRecommended": "Tavsiya etiladi",
+  "profileSecuritySignIn": "Kirish va qurilmalar",
+  "profileSecurityLogs": "Hisob tarixi",
+  "profileSecurityEventsTitle": "Kirish tarixi",
+  "profileSecurityEventsMenuHint": "Qachon va qaysi qurilmadan kirilgan",
+  "profileSecurityEventsLead": "Hisobingizga qachon va qaysi qurilmadan kirilgani shu yerda ko'rinadi.",
+  "profileSecurityEventsEmpty": "Kirishlar hali yo'q",
+  "profileLogPrivate": "Bu ma'lumot faqat sizga ko'rinadi.",
+  "profileActivityTitle": "Hisob faolligi",
+  "profileActivityMenuHint": "Kirishlar, buyurtmalar, hujjatlar va profil o'zgarishlari",
+  "profileActivityLead": "Kirish, buyurtma, hujjat va profil o'zgarishlari shu yerda yoziladi.",
+  "profileActivityEmptyTitle": "Hali harakatlar yo'q",
+  "profileActivityEmptyText": "Kirish, buyurtma, hujjat va profil o'zgarishlari shu yerda yoziladi.",
+  "profileActivitySearchHint": "Jurnaldan qidirish",
+  "profileActivityClear": "Qidiruvni tozalash",
+  "profileActivityNoMatch": "Mos yozuv topilmadi",
+  "profileActivityNoMatchText": "Filtrni o'zgartiring yoki qidiruvni tozalang.",
+  "profileActivityMore": "{total} ta yozuvdan oxirgi {shown} tasi ko'rsatildi. Qidiruv yoki filtr bilan toraytiring.",
+  "@profileActivityMore": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "profileActivityGroupAll": "Barchasi",
+  "profileActivityGroupAuth": "Kirish",
+  "profileActivityGroupOrders": "Buyurtmalar",
+  "profileActivityGroupDocuments": "Hujjatlar",
+  "profileActivityGroupProfile": "Profil",
+  "profileActivityGroupOther": "Boshqa",
+  "profileLogLogin": "Tizimga kirish",
+  "profileLogLogout": "Tizimdan chiqish",
+  "profileLogPayment": "To'lov",
+  "profileLogSubscription": "Obuna",
+  "profileLogGift": "Sovg'a",
+  "profileLogDocument": "Hujjat",
+  "profileLogChat": "Chat",
+  "profileLogSuspiciousLogin": "Shubhali kirish (IP o'zgardi)",
+  "profileLogPasswordChanged": "Parol o'zgartirildi",
+  "profileLogTwoFactorEnabled": "2FA yoqildi",
+  "profileLogTwoFactorDisabled": "2FA o'chirildi",
+  "profileLogNewDeviceLogin": "Yangi qurilmadan kirish",
+  "profileLogNewIpLogin": "Yangi IP manzildan kirish",
+  "profileLogFailedLogin": "Kirish urinishi muvaffaqiyatsiz",
+  "profileLogOtpFailed": "Noto'g'ri kod kiritildi",
+  "profileLogSessionRevoked": "Sessiya yopildi",
+  "profileLogPasswordReset": "Parol tiklandi",
+  "profileLogTelegramLinked": "Telegram ulandi",
+  "profileLogOtpDeliveryChanged": "Kod yuborish usuli o'zgartirildi",
+  "profileReferralsSellerTitle": "Hamkasblarni taklif qilish",
+  "profileReferralsSellerBanner": "Hamkasblaringizni Tezkor Himoyaga taklif qiling",
+  "profileReferralsSellerSubtitle": "Taklif qilgan advokat va yuristlaringiz faol ishlagan sari platforma komissiyangiz kamayadi: 18% dan 13% gacha.",
+  "profileReferralsSellerShareText": "Tezkor Himoya advokat va yuristlar uchun platforma. Mijozlar, buyurtmalar va to'lovlar bir joyda. Mening havolam orqali qo'shiling:",
+  "profileReferralsCommissionTitle": "Komissiya zinapoyasi",
+  "profileReferralsCommissionNow": "Hozirgi komissiya: {pct}%",
+  "@profileReferralsCommissionNow": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsCommissionProgress": "{joined} ta hamkasb qo'shildi. Yana {remaining} ta qo'shilsa, komissiya {pct}% bo'ladi.",
+  "@profileReferralsCommissionProgress": {
+    "placeholders": {
+      "joined": {
+        "type": "int"
+      },
+      "remaining": {
+        "type": "int"
+      },
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsCommissionMax": "Eng past komissiya ochildi: {pct}%.",
+  "@profileReferralsCommissionMax": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsCommissionStart": "Boshlang'ich",
+  "profileReferralsCommissionAt": "{n} ta faol hamkasb",
+  "@profileReferralsCommissionAt": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "profileReferralsCommissionNote": "Komissiyani platformaning o'zi hisoblaydi va qo'llaydi. Bu yerda faqat jarayon ko'rinadi.",
+  "profileReferralsInvitedColleagues": "Taklif qilinganlar",
+  "profileReferralsJoinedColleagues": "Qo'shilganlar",
+  "profileReferralsRewardRow": "Mukofot",
+  "profileReferralsSellerHowSub": "Uch qadam: hamkasblaringiz qo'shiladi, komissiyangiz kamayadi.",
+  "profileReferralsSellerStep1": "Havolangizni advokat va yurist hamkasblaringizga yuboring.",
+  "profileReferralsSellerStep2": "Ular ro'yxatdan o'tadi, tasdiqdan o'tib ishlay boshlaydi.",
+  "profileReferralsSellerStep3": "Faol hamkasblar soni oshgani sari komissiyangiz kamayadi.",
+  "profileReferralsSellerEmptyText": "Havolangizni ulashing. Taklif qilgan hamkasblaringiz shu yerda ko'rinadi.",
+  "profileDataDeleteButton": "Hisobni o'chirish",
+  "profileDataDeleteText": "Nima o'chirilishi va nima saqlanishini ko'ring, so'ng so'rov yuboring.",
+  "profilePromoTitle": "Shaxsiy advokatingiz 24/7",
+  "profilePromoText": "Navbatchi advokat, SOS va hujjat tekshiruvi bitta obunada.",
+  "profilePromoAction": "Tanlash",
+  "profileSessionLastActive": "Oxirgi faollik: {time}",
+  "@profileSessionLastActive": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "profileLogChanges": "O'zgarishlar · {count}",
+  "profileLogBefore": "Avval",
+  "profileLogAfter": "Keyin",
+  "profileLogEmptyValue": "bo'sh",
+  "profileLogYes": "Ha",
+  "profileLogNo": "Yo'q",
+  "profileLogMethodPassword": "Parol bilan",
+  "profileLogMethodCode": "Kod bilan",
+  "profileLogMethodTwoFactor": "Ikki bosqichli tekshiruv",
+  "profileLogMethodTelegram": "Telegram orqali",
+  "@profileLogChanges": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "sellerOrderPageNow": "Current stage",
+  "sellerOrderPageDue": "Due: {date}",
+  "sellerOrderPageWorkDone": "Work done",
+  "sellerOrderPageDelivered": "Result delivered",
+  "sellerOrderPageStepA11y": "{step}. {state}",
+  "sellerOrderPageStepDone": "Done",
+  "sellerOrderPageStepNext": "Still ahead",
+  "sellerOrderPageClientOpen": "Open client card",
+  "sellerOrderPageActChat": "Chat",
+  "sellerOrderPageActCall": "Call",
+  "sellerOrderPageActDocument": "Request document",
+  "sellerOrderPageActTask": "Add task",
+  "sellerOrderPageActSupplemental": "Extra payment"
+}

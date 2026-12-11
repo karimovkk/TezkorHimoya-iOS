@@ -1,0 +1,374 @@
+{
+  "sellerProposalsTitle": "Xizmat takliflarim",
+  "sellerProposalsOne": "Taklif",
+  "sellerProposalsEdit": "Taklifni tahrirlash",
+  "sellerProposalsNewTitle": "Yangi xizmat taklifi",
+  "sellerProposalsNewLead": "Xizmatni to'liq tasvirlang. Tezkor Himoya uni ko'rib chiqadi. Tasdiqlansa, xizmat katalogga qo'shiladi.",
+  "sellerProposalsImproveTitle": "Xizmatni yaxshilash",
+  "sellerProposalsImproveLead": "Xizmatning faqat o'zgaradigan qismini yozing.",
+  "sellerProposalsKindNew": "Yangi xizmat",
+  "sellerProposalsKindImprove": "Yaxshilash",
+  "sellerProposalsImprove": "Yaxshilashni taklif qilish",
+  "sellerProposalsStatusDraft": "Qoralama",
+  "sellerProposalsStatusSubmitted": "Ko'rib chiqilmoqda",
+  "sellerProposalsStatusChanges": "Tuzatish so'raldi",
+  "sellerProposalsStatusRejected": "Rad etildi",
+  "sellerProposalsStatusApproved": "Tasdiqlandi",
+  "sellerProposalsStatusWithdrawn": "Qaytarib olindi",
+  "sellerProposalsIntroTitle": "Xizmatlar katalogini birga boyitamiz",
+  "sellerProposalsIntroText": "Yangi xizmat taklif qiling yoki mavjudini yaxshilang. Mavjud xizmatni yaxshilash uchun uni Xizmatlarim bo'limida oching.",
+  "sellerProposalsOpenCount": "Ochiq takliflar: {open} / {limit}",
+  "@sellerProposalsOpenCount": {
+    "placeholders": {
+      "open": {
+        "type": "int"
+      },
+      "limit": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsEmpty": "Hali taklif yo'q. Birinchi xizmatingizni taklif qiling.",
+  "sellerProposalsCreate": "Xizmat taklif qilish",
+  "sellerProposalsEntryTitle": "Xizmat taklif qilish",
+  "sellerProposalsEntryText": "Katalogda yo'q xizmatni qo'shing yoki mavjudini yaxshilang",
+  "sellerProposalsNotEligibleTitle": "Hozircha taklif yubora olmaysiz",
+  "sellerProposalsWhyExperience": "Kamida {minLegal} yillik tasdiqlangan yuridik tajriba yoki {minAdvokat} yillik advokatlik tajribasi kerak. Hozir tasdiqlangan tajribangiz: {years} yil.",
+  "@sellerProposalsWhyExperience": {
+    "placeholders": {
+      "years": {
+        "type": "String"
+      },
+      "minLegal": {
+        "type": "String"
+      },
+      "minAdvokat": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsWhyProfile": "Avval profilingiz tasdiqdan o'tishi kerak.",
+  "sellerProposalsWhyInactive": "Hisobingiz faol emas. Yordam xizmatiga yozing.",
+  "sellerProposalsWhyExternal": "Takliflarni faqat platformada ishlaydigan advokat va yuristlar yuboradi.",
+  "sellerProposalsFixExperience": "Tajribani tasdiqlash",
+  "sellerProposalsFixLicense": "Guvohnomani tasdiqlash",
+  "sellerProposalsFixProfile": "Tasdiqdan o'tish",
+  "sellerProposalsFixSupport": "Yordamga yozish",
+  "sellerProposalsCardService": "Xizmat",
+  "sellerProposalsCardPrice": "Narx va muddat",
+  "sellerProposalsCardDocuments": "Kerakli hujjatlar",
+  "sellerProposalsCardTerms": "Qidiruv so'zlari",
+  "sellerProposalsCardChecklist": "Nazorat ro'yxati",
+  "sellerProposalsCardPayout": "To'lov rejasi",
+  "sellerProposalsCardAi": "TH AI yordami",
+  "sellerProposalsCardWhy": "O'zgarish va sababi",
+  "sellerProposalsCardDescription": "Xizmat tavsifi",
+  "sellerProposalsCategory": "Kategoriya",
+  "sellerProposalsCategoryPick": "Kategoriyani tanlang",
+  "sellerProposalsName": "Xizmat nomi",
+  "sellerProposalsNameHint": "Masalan, mehnat shartnomasini tekshirish",
+  "sellerProposalsDescription": "Tavsif",
+  "sellerProposalsDescriptionHint": "Mijoz nima oladi va ish qanday bajariladi",
+  "sellerProposalsPrice": "Narx",
+  "sellerProposalsSom": "so'm",
+  "sellerProposalsPriceInvalid": "Narxni kiriting",
+  "sellerProposalsDuration": "Bajarish muddati",
+  "sellerProposalsDurationInvalid": "Muddatni kiriting",
+  "sellerProposalsUnit": "Muddat birligi",
+  "sellerProposalsUnitMinute": "daqiqa",
+  "sellerProposalsUnitHour": "soat",
+  "sellerProposalsUnitDay": "kun",
+  "sellerProposalsExecutor": "Kim bajaradi",
+  "sellerProposalsExecAdvokat": "Faqat advokat",
+  "sellerProposalsExecYurist": "Yurist",
+  "sellerProposalsExecEither": "Advokat yoki yurist",
+  "sellerProposalsDocumentsCaption": "Mijoz buyurtmadan oldin tayyorlab qo'yadi.",
+  "sellerProposalsDocument": "Hujjat",
+  "sellerProposalsDocumentHint": "Masalan, pasport nusxasi",
+  "sellerProposalsTermsCaption": "Mijoz shu so'zlar bilan qidirsa ham xizmat topiladi.",
+  "sellerProposalsTerm": "So'z",
+  "sellerProposalsTermHint": "Masalan, ishdan bo'shatish",
+  "sellerProposalsAdd": "Qo'shish",
+  "sellerProposalsRemove": "Olib tashlash",
+  "sellerProposalsChecklistCaption": "Ijrochi har bandni bajargach belgilaydi. Mijoz jarayonni shu ro'yxatdan kuzatadi.",
+  "sellerProposalsChecklistEmpty": "Nazorat ro'yxatiga kamida bitta band qo'shing.",
+  "sellerProposalsRequired": "Majburiy",
+  "sellerProposalsOptional": "Ixtiyoriy",
+  "sellerProposalsClientSees": "Mijoz ko'radi: {title}",
+  "@sellerProposalsClientSees": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsItemAdd": "Band qo'shish",
+  "sellerProposalsItemNew": "Yangi band",
+  "sellerProposalsItemEdit": "Bandni tahrirlash",
+  "sellerProposalsItemLead": "Ijrochi bajaradigan bitta qadam.",
+  "sellerProposalsItemRemove": "Bandni o'chirish",
+  "sellerProposalsItemExecutor": "Ijrochi uchun nomi",
+  "sellerProposalsItemExecutorHint": "Masalan, hujjatlarni o'rganish",
+  "sellerProposalsItemClient": "Mijoz ko'radigan nomi",
+  "sellerProposalsItemClientHint": "Masalan, hujjatlaringiz o'rganilmoqda",
+  "sellerProposalsItemRequired": "Majburiy band",
+  "sellerProposalsItemProof": "Qanday tasdiqlanadi",
+  "sellerProposalsItemProofHelper": "Belgilash doim bor. Kerak bo'lsa izoh, rasm yoki fayl ham so'raladi.",
+  "sellerProposalsItemSection": "To'lov bosqichi",
+  "sellerProposalsItemSectionHelper": "Shu bosqichning bandlari bajarilgach, uning puli to'lanadi.",
+  "sellerProposalsMethodCheckbox": "Belgilash",
+  "sellerProposalsMethodComment": "Izoh",
+  "sellerProposalsMethodImage": "Rasm",
+  "sellerProposalsMethodFile": "Fayl",
+  "sellerProposalsPayoutCaption": "Buyurtma qabul qilinganda 40% to'lanadi. Qolgan 60 foizni bosqichlarga bo'ling.",
+  "sellerProposalsPayoutAcceptance": "Buyurtma qabul qilinganda",
+  "sellerProposalsPayoutAcceptanceNote": "O'zgarmaydi",
+  "sellerProposalsReleaseOnComplete": "Bosqich bajarilganda",
+  "sellerProposalsReleaseDelayed": "Xizmat yakunlangach, 15 daqiqadan keyin",
+  "sellerProposalsPayoutOk": "Jami 100%. Reja to'g'ri.",
+  "sellerProposalsPayoutLeft": "Yana {n}% taqsimlang.",
+  "@sellerProposalsPayoutLeft": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsPayoutOver": "Bosqichlar jami {n}% ga oshib ketdi.",
+  "@sellerProposalsPayoutOver": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsPayoutNoDelayed": "Kamida bitta bosqich xizmat yakunlangach to'lansin.",
+  "sellerProposalsPayoutCommission": "Yakunlangach to'lanadigan bosqichlar jami kamida {n}% bo'lsin.",
+  "@sellerProposalsPayoutCommission": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsPayoutEmpty": "Har bosqichning nomi va foizi bo'lsin.",
+  "sellerProposalsSectionAdd": "Bosqich qo'shish",
+  "sellerProposalsSectionNew": "Yangi bosqich",
+  "sellerProposalsSectionEdit": "Bosqichni tahrirlash",
+  "sellerProposalsSectionLead": "Ishning bir qismi. U bajarilgach, ulushi to'lanadi.",
+  "sellerProposalsSectionRemove": "Bosqichni o'chirish",
+  "sellerProposalsSectionTitle": "Bosqich nomi",
+  "sellerProposalsSectionTitleHint": "Masalan, da'vo arizasi tayyor",
+  "sellerProposalsSectionPercent": "Ulushi",
+  "sellerProposalsSectionFree": "Bo'sh qolgan: {n}%",
+  "@sellerProposalsSectionFree": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsSectionPercentRange": "1 dan {n} gacha son kiriting",
+  "@sellerProposalsSectionPercentRange": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsSectionDelayed": "Xizmat yakunlangach to'lansin",
+  "sellerProposalsSectionDelayedHelper": "Pul xizmat yakunlangach 15 daqiqadan keyin tushadi. Bunday bosqichlar jami kamida {n}% bo'lishi kerak.",
+  "@sellerProposalsSectionDelayedHelper": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsSectionFirst": "Asosiy ish",
+  "sellerProposalsSectionFinal": "Yakuniy natija",
+  "sellerProposalsSectionUntitled": "Nomsiz bosqich",
+  "sellerProposalsAi": "TH AI qanday yordam bersin",
+  "sellerProposalsAiHint": "Masalan, mijoz hujjatlaridan xavfli bandlarni topsin",
+  "sellerProposalsRationale": "Nima o'zgaradi va nega",
+  "sellerProposalsRationaleHint": "Masalan, mijozlar ko'pincha shu hujjatni unutadi",
+  "sellerProposalsRationaleShort": "Kamida {n} ta belgi yozing",
+  "@sellerProposalsRationaleShort": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsChangeDocuments": "Hujjatlar ro'yxatini o'zgartirish",
+  "sellerProposalsChangeChecklist": "Nazorat ro'yxatini o'zgartirish",
+  "sellerProposalsNoChanges": "Kamida bitta o'zgarish kiriting: tavsif, hujjatlar yoki nazorat ro'yxati.",
+  "sellerProposalsFixFields": "Belgilangan maydonlarni to'ldiring.",
+  "sellerProposalsSaveDraft": "Qoralamani saqlash",
+  "sellerProposalsChangesNote": "Tekshiruvchi izohi",
+  "sellerProposalsRejectedNote": "Rad etish sababi",
+  "sellerProposalsOutdatedTitle": "Xizmat yangilangan",
+  "sellerProposalsOutdatedText": "Siz taklif yozganingizdan keyin xizmat o'zgardi. Taklifni xizmatning yangi holatiga moslang.",
+  "sellerProposalsRebase": "Yangilash",
+  "sellerProposalsRebased": "Taklif xizmatning yangi holatiga moslandi",
+  "sellerProposalsMore": "Amallar",
+  "sellerProposalsHistory": "Jarayon tarixi",
+  "sellerProposalsEventCreated": "Yaratildi",
+  "sellerProposalsEventUpdated": "O'zgartirildi",
+  "sellerProposalsEventRebased": "Yangi holatga moslandi",
+  "sellerProposalsSubmit": "Ko'rib chiqishga yuborish",
+  "sellerProposalsSubmitTitle": "Taklifni yuborasizmi?",
+  "sellerProposalsSubmitText": "Ko'rib chiqilayotganda taklifni tahrirlab bo'lmaydi. Natija bildirishnomada keladi.",
+  "sellerProposalsSubmitted": "Taklif ko'rib chiqishga yuborildi",
+  "sellerProposalsWithdraw": "Qaytarib olish",
+  "sellerProposalsWithdrawTitle": "Taklifni qaytarib olasizmi?",
+  "sellerProposalsWithdrawText": "Taklif yopiladi. Keyin yangisini yuborishingiz mumkin.",
+  "sellerProposalsWithdrawn": "Taklif qaytarib olindi",
+  "sellerProposalsErrLimit": "Bir vaqtda 10 tagacha ochiq taklif bo'lishi mumkin. Birortasi ko'rib chiqilishini kuting yoki uni qaytarib oling.",
+  "sellerProposalsErrDuplicate": "Bu xizmat uchun ochiq taklifingiz bor.",
+  "sellerProposalsErrTitle": "Bu kategoriyada shunday nomli xizmat bor.",
+  "sellerProposalsErrAdvokatOnly": "Bu xizmatni faqat advokat bajaradi.",
+  "sellerProposalsErrOutdated": "Xizmat yangilangan. Taklifni yangilab, qayta urinib ko'ring.",
+  "sellerProposalsErrSeller": "Takliflarni faqat advokat va yuristlar yuboradi.",
+  "sellerProposalsErrConflict": "Taklif shu orada o'zgardi. Sahifani tortib yangilang.",
+  "sellerProposalsCheckBy": "Tasdiq: {methods}",
+  "@sellerProposalsCheckBy": {
+    "placeholders": {
+      "methods": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsStageOf": "Bosqich: {name}",
+  "@sellerProposalsStageOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsAuthorTitle": "Muallif ulushi",
+  "sellerProposalsAuthorService": "Sizning xizmatingiz",
+  "sellerProposalsAuthorActive": "Ulush faol: har sotuvdan {percent}%",
+  "@sellerProposalsAuthorActive": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsAuthorReady": "Shartlar bajarildi. Ulushni Tezkor Himoya yoqadi.",
+  "sellerProposalsAuthorWaiting": "Shartlar bajarilsa, har sotuvdan {percent}% olasiz",
+  "@sellerProposalsAuthorWaiting": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsAuthorSellers": "Xizmatni yoqqan advokatlar: {n} / {need}",
+  "@sellerProposalsAuthorSellers": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsAuthorSales": "Sotuvlar: {n} / {need}",
+  "@sellerProposalsAuthorSales": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "need": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsAddTitle": "Xizmat qo'shish",
+  "sellerProposalsAddCatalog": "Katalogdan tanlash",
+  "sellerProposalsAddCatalogText": "Tayyor xizmatni qo'shing va narxini belgilang",
+  "sellerProposalsAddOwn": "O'z xizmatimni yaratish",
+  "sellerProposalsAddOwnText": "Katalogda yo'q xizmatni o'zingiz tuzing. Tasdiqlansa, u katalogga chiqadi, hamkasblaringiz sotganda esa sizga muallif ulushi tushadi.",
+  "sellerProposalsFixIn": "Quyidagilarni to'g'irlang: {fields}.",
+  "@sellerProposalsFixIn": {
+    "placeholders": {
+      "fields": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsPriceMax": "Narx {max} so'mdan oshmasin",
+  "@sellerProposalsPriceMax": {
+    "placeholders": {
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsDurationMax": "Bu birlikda eng ko'pi {n}",
+  "@sellerProposalsDurationMax": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsSectionNoItems": "{names} bosqichiga band biriktirilmagan. Har bosqichda kamida bitta band bo'lsin.",
+  "@sellerProposalsSectionNoItems": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsSectionNoItemsShort": "Band biriktirilmagan",
+  "sellerProposalsSectionItems": "{n} ta band",
+  "@sellerProposalsSectionItems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsItemPickSection": "Bosqichni tanlang",
+  "sellerProposalsItemFix": "Bandni ochib, to'g'irlang",
+  "sellerProposalsCategoryInactive": "Bu kategoriya hozir faol emas. Boshqasini tanlang.",
+  "sellerProposalsListMax": "Ko'pi bilan {n} ta qo'shiladi",
+  "@sellerProposalsListMax": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsBenefitsTitle": "Bu sizga nima beradi",
+  "sellerProposalsBenefitCatalogTitle": "Xizmatingiz katalogda",
+  "sellerProposalsBenefitCatalogText": "Tasdiqlansa, xizmat Tezkor Himoya katalogiga qo'shiladi va Xizmatlarimda o'zi yoqiladi. Mijozlar uni sizdan sotib oladi.",
+  "sellerProposalsBenefitShareTitle": "Muallif ulushi",
+  "sellerProposalsBenefitShareText": "Hamkasblaringiz ham shu xizmatni sotsa, har buyurtmadan {percent}% sizga tushadi.",
+  "@sellerProposalsBenefitShareText": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerProposalsBenefitShareTextPlain": "Hamkasblaringiz ham shu xizmatni sotsa, har buyurtmadan ulush sizga tushadi.",
+  "sellerProposalsBenefitStartTitle": "Ulush qachon boshlanadi",
+  "sellerProposalsBenefitStartText": "Xizmatni kamida {sellers} ta hamkasbingiz yoqqach va uni {sales} ta mijoz sotib olgach. Jarayonni «Xizmat takliflarim»da ko'rasiz.",
+  "@sellerProposalsBenefitStartText": {
+    "placeholders": {
+      "sellers": {
+        "type": "int"
+      },
+      "sales": {
+        "type": "int"
+      }
+    }
+  },
+  "sellerProposalsBenefitStartTextPlain": "Xizmatni yetarlicha hamkasbingiz yoqib, mijozlar sotib olgach. Jarayonni «Xizmat takliflarim»da ko'rasiz."
+}

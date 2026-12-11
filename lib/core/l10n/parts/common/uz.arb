@@ -1,0 +1,247 @@
+{
+  "commonAppName": "Tezkor Himoya",
+  "commonRetry": "Qayta urinish",
+  "commonCancel": "Bekor qilish",
+  "commonConfirm": "Tasdiqlash",
+  "commonSave": "Saqlash",
+  "commonClose": "Yopish",
+  "commonBack": "Orqaga",
+  "commonNext": "Keyingi",
+  "commonDone": "Tayyor",
+  "commonContinue": "Davom etish",
+  "commonSend": "Yuborish",
+  "commonDelete": "O'chirish",
+  "commonEdit": "Tahrirlash",
+  "commonAdd": "Qo'shish",
+  "commonSearch": "Qidirish",
+  "commonFilter": "Filtr",
+  "commonApply": "Qo'llash",
+  "commonReset": "Tozalash",
+  "commonAll": "Hammasi",
+  "commonYes": "Ha",
+  "commonNo": "Yo'q",
+  "commonOk": "Yaxshi",
+  "commonLoading": "Yuklanmoqda…",
+  "commonLoadMore": "Ko'proq yuklash",
+  "commonEmpty": "Hech narsa topilmadi",
+  "commonNone": "Yo'q",
+  "commonUntitled": "Nomsiz",
+  "commonRequired": "Bu maydonni to'ldiring",
+  "commonCopy": "Nusxa olish",
+  "commonCopied": "Nusxa olindi",
+  "commonDetails": "Batafsil",
+  "commonOpen": "Ochish",
+  "commonDownload": "Yuklab olish",
+  "commonAttachFile": "Fayl biriktirish",
+  "commonFile": "Fayl",
+  "commonPhone": "Telefon raqami",
+  "commonPassword": "Parol",
+  "commonPhoneInvalid": "Telefon raqamini to'liq kiriting (9 ta raqam)",
+  "commonPasswordTooShort": "Parol kamida 8 belgidan iborat bo'lsin",
+  "commonOffline": "Telefoningiz internetga ulanmagan. Wi-Fi yoki mobil internetni yoqing va qayta urinib ko'ring.",
+  "commonOfflineTitle": "Internet aloqasi yo'q",
+  "commonServerError": "Xatolik yuz berdi. Qayta urinib ko'ring.",
+  "commonServiceUnavailable": "Xizmat vaqtincha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "commonRateLimited": "Juda ko'p urinish. Bir ozdan so'ng qayta urining.",
+  "commonForbidden": "Bu amal uchun ruxsat yo'q.",
+  "commonNotFound": "Ma'lumot topilmadi.",
+  "commonConflict": "Holat o'zgargan, ma'lumot yangilandi.",
+  "commonLoginRequired": "Davom etish uchun tizimga kiring.",
+  "commonFileTooBig": "Fayl ruxsat etilgan hajmdan katta.",
+  "commonUnsupportedFile": "Fayl turi qo'llab-quvvatlanmaydi yoki fayl buzilgan.",
+  "commonContactBlocked": "Platformadan tashqarida bog'lanish ma'lumotini yozish mumkin emas. Muloqotni tizim ichida davom ettiring.",
+  "commonRequestId": "So'rov ID: {id}",
+  "@commonRequestId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "commonAccessChanged": "Ruxsatlaringiz o'zgardi. Endi foydalana olmaydigan amallar yashirildi.",
+  "commonPageClosed": "Bu bo'lim hisobingiz uchun yopilgan.",
+  "commonSessionExpired": "Uzoq vaqt faollik bo'lmagani uchun sessiya tugadi. Qaytadan kiring.",
+  "commonOtpChannelUnavailable": "Tasdiqlash kodini yuborib bo'lmadi: tanlangan usul vaqtincha ishlamayapti. Birozdan so'ng qayta urinib ko'ring.",
+  "commonPaymentRequired": "Davom etish uchun to'lov yoki tarif kerak.",
+  "commonWaitSeconds": "{seconds} soniyadan keyin qayta urining",
+  "@commonWaitSeconds": {
+    "placeholders": {
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "commonOpenFailed": "Faylni ochib bo'lmadi.",
+  "commonLinkFailed": "Havolani ochib bo'lmadi.",
+  "commonDiscardTitle": "O'zgarishlar saqlanmasinmi?",
+  "commonDiscardText": "Kiritgan ma'lumotlaringiz saqlanmaydi.",
+  "commonDiscardConfirm": "Saqlamasdan yopish",
+  "commonDiscardCancel": "Davom etish",
+  "commonVerified": "Tasdiqlangan",
+  "commonStatusActive": "Faol",
+  "commonStatusCompleted": "Yakunlangan",
+  "commonStatusCancelled": "Bekor qilingan",
+  "commonStatusPending": "Kutilmoqda",
+  "commonErrCategoryNotFound": "Bu kategoriya endi mavjud emas. Boshqasini tanlang.",
+  "commonErrSubcategoryNotFound": "Bu subkategoriya endi mavjud emas. Boshqasini tanlang.",
+  "commonErrSubcategoryMismatch": "Bu subkategoriya boshqa kategoriyaga tegishli. Subkategoriyani qaytadan tanlang.",
+  "commonErrExperienceDatesInvalid": "Tugash sanasi boshlanish sanasidan oldin bo'lishi mumkin emas.",
+  "commonErrExperienceFutureDate": "Sana kelajakda bo'lishi mumkin emas.",
+  "commonErrEvidenceTooLarge": "Fayl 20 MB dan katta. Kichikroq fayl tanlang.",
+  "commonErrEvidenceType": "Bu turdagi fayl qabul qilinmaydi. PDF, JPEG, PNG, WebP, DOC yoki DOCX yuklang.",
+  "commonUseWebTitle": "Veb-saytdan foydalaning",
+  "commonLanguageUz": "O'zbekcha",
+  "commonLanguageRu": "Русский",
+  "commonLanguageEn": "English",
+  "commonLanguage": "Ilova tili",
+  "commonMenu": "Menyu",
+  "commonSupport": "Yordam",
+  "commonUserId": "ID {id}",
+  "@commonUserId": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "commonMenuDocuments": "Hujjat tayyorlash",
+  "commonMenuServicesGroup": "Xizmatlar",
+  "commonMenuAccountGroup": "Hisob",
+  "commonMenuHelpGroup": "Yordam va hujjatlar",
+  "commonAppVersion": "Versiya {version}",
+  "@commonAppVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "commonClickTitle": "Click orqali to'lov",
+  "commonClickPay": "Click'da to'lash",
+  "commonClickReopen": "Click'ni qayta ochish",
+  "commonClickCheck": "Holatni tekshirish",
+  "commonClickReady": "Hisob tayyor. To'lash uchun Click'ni oching.",
+  "commonClickWaitTitle": "To'lov tasdig'i kutilmoqda",
+  "commonClickWaitText": "To'lovni ochilgan Click sahifasida yakunlang. To'lov tasdiqlanishi bilan shu yerda ko'rinadi.",
+  "commonClickPaid": "To'lov qabul qilindi",
+  "commonClickErrNotFound": "To'lov topilmadi. Buyurtma holati yangilandi.",
+  "commonClickRestorePending": "To'lov hali tasdiqlanmagan",
+  "commonClickReceipt": "Chekni ochish",
+  "commonClickExpiredTitle": "To'lov havolasi eskirdi",
+  "commonClickExpiredText": "Yangi havola oling. Buyurtmangiz saqlanib qoladi.",
+  "commonClickRenew": "Yangi havola olish",
+  "commonClickCancelled": "To'lov bekor qilindi",
+  "commonClickFailed": "To'lov amalga oshmadi",
+  "commonClickRefunded": "Pul qaytarildi",
+  "commonClickPartlyRefunded": "Pulning bir qismi qaytarildi",
+  "commonPayLapsedTitle": "To'lov muddati o'tdi",
+  "commonPayLapsedText": "To'lov 48 soat ichida amalga oshirilmadi. Yangi to'lov oching.",
+  "commonPayLapsedAction": "Yangi to'lov",
+  "commonPayLapsedClosed": "Buyurtma yopilgan. Yangi to'lov ochilmaydi.",
+  "commonClickTimeout": "Hali tasdiq kelmadi. Click'da to'lagan bo'lsangiz, holatni tekshiring.",
+  "commonClickLinkFailed": "To'lov sahifasini ochib bo'lmadi. Qayta urinib ko'ring.",
+  "commonClickErrUnavailable": "Click vaqtincha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "commonClickErrRejected": "Click hisobni qabul qilmadi. Qayta urinib ko'ring.",
+  "commonClickErrNotConfigured": "Click hozir mavjud emas.",
+  "commonClickErrStatusChanged": "To'lov holati yangilandi.",
+  "commonClickErrCurrency": "Faqat so'mda to'lash mumkin.",
+  "commonClickReceiptFailed": "Chekni ochib bo'lmadi.",
+  "commonAtmosTitle": "ATMOS orqali to'lov",
+  "commonAtmosPay": "ATMOS orqali to'lash",
+  "commonAtmosReopen": "ATMOS'ni qayta ochish",
+  "commonAtmosReady": "Hisob tayyor. To'lash uchun ATMOS sahifasini oching.",
+  "commonAtmosWaitText": "To'lovni ochilgan ATMOS sahifasida yakunlang. To'lov tasdiqlanishi bilan shu yerda ko'rinadi.",
+  "commonAtmosErrUnavailable": "ATMOS vaqtincha ishlamayapti. Birozdan keyin qayta urinib ko'ring.",
+  "commonAtmosErrRejected": "ATMOS hisobni qabul qilmadi. Qayta urinib ko'ring.",
+  "commonAtmosErrNotConfigured": "ATMOS hozir mavjud emas.",
+  "commonPayErrUrlRejected": "To'lov sahifasi tekshiruvdan o'tmadi, u ochilmadi. Yordam xizmatiga yozing.",
+  "commonPayErrFiscal": "To'lov ma'lumotlarida xatolik bor. Yordam xizmatiga yozing.",
+  "commonErrPaymentProvider": "To'lov faqat Click yoki ATMOS orqali qilinadi. Qayta urinib ko'ring.",
+  "commonErrSosMinutesOver": "Shoshilinch yordam daqiqalari tugadi. Ular tarif boshlangan kundan har 30 kunda yangilanadi.",
+  "commonErrSosMinutesOverOn": "Shoshilinch yordam daqiqalari tugadi. Ular {date} da yangilanadi.",
+  "@commonErrSosMinutesOverOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "commonErrPeopleSearchClosed": "Odam qidirish hisobingiz uchun yopiq.",
+  "commonErrCallNeedsPaidOrder": "Qo'ng'iroq va uchrashuv faqat to'langan faol buyurtma chatida ochiladi. Ularda faqat shu buyurtma mijozi qatnashadi.",
+  "commonErrInviteOrderClientOnly": "Faqat shu buyurtma mijozini taklif qilish mumkin.",
+  "commonErrRegionInvalid": "Viloyatni ro'yxatdan qayta tanlang.",
+  "commonErrReferralInvalid": "Bunday taklif kodi topilmadi.",
+  "commonReceiptTitle": "To'lov cheki",
+  "commonReceiptPaidWith": "{amount} · {method} orqali to'landi",
+  "@commonReceiptPaidWith": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "commonReceiptPdf": "Rasmiy chek (PDF)",
+  "commonReceiptAgain": "Qayta chiqarish",
+  "commonReceiptDone": "Tayyor",
+  "commonReceiptKind": "To'lov cheki",
+  "commonReceiptNumber": "Chek",
+  "commonReceiptDate": "Sana",
+  "commonReceiptOrder": "Buyurtma",
+  "commonReceiptMethod": "To'lov",
+  "commonReceiptMethodCard": "Karta",
+  "commonReceiptAmount": "Summa",
+  "commonReceiptTotal": "Jami",
+  "commonReceiptStatus": "Holat",
+  "commonReceiptApproved": "Tasdiqlandi",
+  "commonReceiptStamp": "TO'LANDI",
+  "commonReceiptThanks": "Tezkor Himoya'ni tanlaganingiz uchun rahmat!",
+  "commonReceiptForPlan": "Tarif to'lovi",
+  "commonReceiptForChat": "Xususiy chat",
+  "commonReceiptForDocument": "Hujjat tayyorlash",
+  "commonReceiptForService": "Yuridik xizmat",
+  "commonReceiptForPayment": "To'lov",
+  "commonImageEditDone": "Tayyor",
+  "commonImageEditUndo": "Orqaga",
+  "commonImageEditRedo": "Qaytarish",
+  "commonImageEditCrop": "Kesish",
+  "commonImageEditRotate": "Burish",
+  "commonImageEditDraw": "Chizish",
+  "commonImageEditRedact": "Yashirish",
+  "commonImageEditFailed": "Rasmni tahrirlab bo'lmadi",
+  "commonImageEditAction": "Tahrirlash",
+  "commonProAiSubscription": "Bu imkoniyat TH AI obunasi bilan ishlaydi.",
+  "commonProAiApproval": "Bu imkoniyat tasdiqlangan advokat va yuristlar uchun.",
+  "commonProAiReadOnly": "Chat yakunlangan. Yangi variant tayyorlanmaydi.",
+  "commonProAiMessage": "Bu xabar uchun variant tayyorlab bo'lmaydi.",
+  "commonProAiOrder": "Buyurtma topilmadi.",
+  "commonProAiInvalid": "So'rovni bajarib bo'lmadi. Ilovani yangilab ko'ring.",
+  "commonProAiFailed": "TH AI hozir javob bermadi. Qayta urinib ko'ring.",
+  "commonProAiPlans": "Tarifni tanlash",
+  "commonProcessing": "Yuborilmoqda…",
+  "commonDoneTitle": "Muvaffaqiyatli!",
+  "commonDoneNice": "Ajoyib!",
+  "commonNumberCopy": "Raqam: {number}. Nusxa olish",
+  "@commonNumberCopy": {
+    "description": "Raqam kapsulasi (ekran o'quvchi): raqam va nusxa olish.",
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "commonErrUrgentCallActive": "Sizda hozir faol qo'ng'iroq bor. Avval uni yakunlang, keyin yangi so'rov yuboring.",
+  "commonErrUrgentTooMany": "{minutes, plural, other{So'rovlar juda ko'p yuborildi. {minutes} daqiqadan keyin qayta urinib ko'ring.}}",
+  "@commonErrUrgentTooMany": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "commonErrFamilySeats": "Tarifingizdagi oila a'zolari uchun joy to'ldi.",
+  "commonErrRecordingActive": "Yozib olish ketayotganda ruxsatni o'zgartirib bo'lmaydi.",
+  "commonErrDocPlan": "Bu hujjat bilan ishlash uchun tarif kerak."
+}

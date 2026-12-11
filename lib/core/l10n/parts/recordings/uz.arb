@@ -1,0 +1,86 @@
+{
+  "recordingsTitle": "Uchrashuv yozuvlari",
+  "recordingsMenu": "Uchrashuv yozuvlari",
+  "recordingsEmptyTitle": "Hali yozuv yo'q",
+  "recordingsEmptyText": "Qo'ng'iroq paytida yuqoridagi yozib olish tugmasini bosing.",
+  "recordingsRecovered": "Tiklangan",
+  "recordingsRecoveredHint": "Yozuv paytida ilova yopilib qolgan. Oxirgi soniyalar yozilmagan bo'lishi mumkin.",
+  "recordingsConsentBy": "Rozilik: {names}",
+  "@recordingsConsentBy": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsAllowedBy": "Ruxsat: {names}",
+  "@recordingsAllowedBy": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsNotified": "Xabardor qilingan: {names}",
+  "@recordingsNotified": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsPlay": "Tinglash",
+  "recordingsShare": "Ulashish",
+  "recordingsDelete": "O'chirish",
+  "recordingsDeleteTitle": "Yozuvni o'chirish",
+  "recordingsDeleteLead": "U butunlay o'chadi va uni qaytarib bo'lmaydi.",
+  "recordingsDeleteFailed": "O'chirib bo'lmadi. Qayta urinib ko'ring.",
+  "recordingsDeleted": "Yozuv o'chirildi",
+  "recordingsNoApp": "Bu faylni ochadigan ilova topilmadi. Uni «Ulashish» orqali oching.",
+  "recordingsMissing": "Yozuv fayli topilmadi",
+  "recordingsShareFailed": "Ulashib bo'lmadi",
+  "recordingsTotal": "Jami: {count} ta · {size}",
+  "@recordingsTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsUntitled": "Uchrashuv",
+  "recordingsToday": "Bugun",
+  "recordingsYesterday": "Kecha",
+  "recordingsToFiles": "Fayllarimga yuklash",
+  "recordingsToFilesHint": "Mijoz papkasiga qo'ying, u yerda matnga o'girsa bo'ladi",
+  "recordingsPlayerArtist": "Tezkor Himoya · uchrashuv yozuvi",
+  "recordingsPlayerBack": "15 soniya orqaga",
+  "recordingsPlayerForward": "15 soniya oldinga",
+  "recordingsPlayerPause": "Pauza",
+  "recordingsPlayerRate": "Tezlik: {rate}",
+  "@recordingsPlayerRate": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "recordingsPlayerLockHint": "Telefonni qulflasangiz ham eshitilaveradi. Boshqaruv qulf ekranida turadi.",
+  "recordingsPlayerFailed": "Yozuvni ochib bo'lmadi.",
+  "recordingsUploading": "Tezkor Himoyaga yuborilmoqda",
+  "recordingsUploaded": "Tezkor Himoyaga yuborildi. Matni tayyorlanadi.",
+  "recordingsUploadFailed": "Yuborilmadi",
+  "recordingsUploadTooLarge": "Yozuv juda katta, yuborib bo'lmadi",
+  "recordingsTranscript": "Matnini ko'rish",
+  "recordingsUploadedClient": "Advokatga yuborildi",
+  "recordingsUploadTooLong": "Yozuv 4 soatdan uzun, yuborib bo'lmadi",
+  "recordingsRejectedConsent": "Rozilik berilmagan, yuborib bo'lmadi",
+  "recordingsRejectedForbidden": "Bu yozuvni yuborishga ruxsat yo'q",
+  "recordingsRejectedFile": "Fayl qabul qilinmadi",
+  "recordingsRejected": "Tezkor Himoya yozuvni qabul qilmadi",
+  "recordingsOpenInFiles": "Fayllarimda ochish",
+  "recordingsDeleteLeadSent": "U telefondan o'chadi. «Fayllarim»dagi nusxasi va matni qoladi.",
+  "recordingsDeleteLeadSentClient": "U telefondan o'chadi. Advokatga yuborilgan nusxasi qoladi."
+}

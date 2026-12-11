@@ -1,0 +1,32 @@
+{
+  "sellerOrderPageNow": "Hozirgi bosqich",
+  "sellerOrderPageDue": "Muddat: {date}",
+  "@sellerOrderPageDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrderPageWorkDone": "Ish bajarildi",
+  "sellerOrderPageDelivered": "Natija topshirildi",
+  "sellerOrderPageStepA11y": "{step}. {state}",
+  "@sellerOrderPageStepA11y": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      },
+      "state": {
+        "type": "String"
+      }
+    }
+  },
+  "sellerOrderPageStepDone": "Bajarilgan",
+  "sellerOrderPageStepNext": "Hali oldinda",
+  "sellerOrderPageClientOpen": "Mijoz kartasini ochish",
+  "sellerOrderPageActChat": "Chat",
+  "sellerOrderPageActCall": "Qo'ng'iroq",
+  "sellerOrderPageActDocument": "Hujjat so'rash",
+  "sellerOrderPageActTask": "Vazifa qo'shish",
+  "sellerOrderPageActSupplemental": "Qo'shimcha to'lov"
+}

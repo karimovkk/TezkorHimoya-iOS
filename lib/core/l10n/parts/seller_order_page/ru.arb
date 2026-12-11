@@ -1,0 +1,15 @@
+{
+  "sellerOrderPageNow": "Текущий этап",
+  "sellerOrderPageDue": "Срок: {date}",
+  "sellerOrderPageWorkDone": "Работа выполнена",
+  "sellerOrderPageDelivered": "Результат передан",
+  "sellerOrderPageStepA11y": "{step}. {state}",
+  "sellerOrderPageStepDone": "Выполнено",
+  "sellerOrderPageStepNext": "Ещё впереди",
+  "sellerOrderPageClientOpen": "Открыть карточку клиента",
+  "sellerOrderPageActChat": "Чат",
+  "sellerOrderPageActCall": "Звонок",
+  "sellerOrderPageActDocument": "Запросить документ",
+  "sellerOrderPageActTask": "Добавить задачу",
+  "sellerOrderPageActSupplemental": "Доплата"
+}

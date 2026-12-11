@@ -1,0 +1,287 @@
+{
+  "lawyerAssistDisclaimer": "AI qoralamasi, yuridik xulosa emas. Yuborishdan oldin tekshiring.",
+  "lawyerAssistToolsTitle": "Advokat vositalari",
+  "lawyerAssistReplyTitle": "AI javob",
+  "lawyerAssistReplyLead": "Maqsadni tanlang. TH AI uchta javob variantini tayyorlaydi, tanlaganingiz yozish maydoniga tushadi.",
+  "lawyerAssistIntent": "Maqsad",
+  "lawyerAssistIntentAuto": "Suhbatga qarab",
+  "lawyerAssistIntentGreeting": "Salomlashish",
+  "lawyerAssistIntentFirstContact": "Birinchi aloqa",
+  "lawyerAssistIntentRequestDocuments": "Hujjat so'rash",
+  "lawyerAssistIntentFeeQuote": "Narxni aytish",
+  "lawyerAssistIntentPaymentReminder": "To'lov eslatmasi",
+  "lawyerAssistIntentStatusUpdate": "Ish holati",
+  "lawyerAssistIntentDeadlineReminder": "Muddat eslatmasi",
+  "lawyerAssistIntentFollowUp": "Qayta bog'lanish",
+  "lawyerAssistIntentMeetingSchedule": "Uchrashuv belgilash",
+  "lawyerAssistIntentDecline": "Rad javobi",
+  "lawyerAssistIntentExplainLawBasics": "Jarayonni tushuntirish",
+  "lawyerAssistIntentClosing": "Ishni yakunlash",
+  "lawyerAssistIntentConfidentiality": "Maxfiylik",
+  "lawyerAssistTone": "Ohang",
+  "lawyerAssistToneFormal": "Rasmiy",
+  "lawyerAssistToneFriendly": "Samimiy",
+  "lawyerAssistLanguage": "Javob tili",
+  "lawyerAssistLangUz": "O'zbekcha",
+  "lawyerAssistLangRu": "Ruscha",
+  "lawyerAssistLangEn": "Inglizcha",
+  "lawyerAssistLangAuto": "Avtomatik",
+  "lawyerAssistInstruction": "Qo'shimcha ko'rsatma",
+  "lawyerAssistInstructionHint": "Masalan: uchrashuvni payshanbaga taklif qiling",
+  "lawyerAssistGet": "Variantlarni olish",
+  "lawyerAssistAgain": "Boshqa variantlar",
+  "lawyerAssistWorking": "TH AI javob tayyorlamoqda…",
+  "lawyerAssistVariant": "{n}-variant",
+  "@lawyerAssistVariant": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistUseText": "Yozish maydoniga qo'yish",
+  "lawyerAssistFillIn": "To'ldiring: {names}",
+  "@lawyerAssistFillIn": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAssistRisk": "Tekshiring",
+  "lawyerAssistFromTemplate": "Shablondan tanlash",
+  "lawyerAssistFromTemplateNote": "Tayyor matnlar: salomlashish, to'lov, hujjatlar va boshqalar",
+  "lawyerAssistRateLimited": "Bir soatlik so'rovlar tugadi. {minutes} daqiqadan keyin urinib ko'ring.",
+  "@lawyerAssistRateLimited": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistPaused": "TH AI vaqtincha o'chirilgan. Birozdan keyin urinib ko'ring.",
+  "lawyerAssistTemplatesTitle": "Javob shablonlari",
+  "lawyerAssistTemplatesSearch": "Shablon nomi yoki matni",
+  "lawyerAssistTemplatesEmpty": "Shablon topilmadi",
+  "lawyerAssistTemplatesEmptyText": "Boshqa bo'lim yoki so'zni tanlab ko'ring.",
+  "lawyerAssistTemplatesNew": "Yangi shablon",
+  "lawyerAssistTemplatesMine": "Mening shablonlarim",
+  "lawyerAssistCatFirstContact": "Birinchi aloqa",
+  "lawyerAssistCatDocuments": "Hujjatlar",
+  "lawyerAssistCatFeePayment": "Narx va to'lov",
+  "lawyerAssistCatReminders": "Eslatmalar",
+  "lawyerAssistCatStatus": "Ish holati",
+  "lawyerAssistCatClosing": "Yakunlash",
+  "lawyerAssistCatDifficult": "Qiyin vaziyatlar",
+  "lawyerAssistCatConfidentiality": "Maxfiylik",
+  "lawyerAssistCatCustom": "Boshqa",
+  "lawyerAssistVarClientName": "Mijoz ismi",
+  "lawyerAssistVarLawyerName": "Advokat ismi",
+  "lawyerAssistVarOrderTitle": "Buyurtma nomi",
+  "lawyerAssistVarCaseNumber": "Ish raqami",
+  "lawyerAssistVarDeadline": "Muddat",
+  "lawyerAssistVarHearingDate": "Sud majlisi sanasi",
+  "lawyerAssistVarAmount": "Summa",
+  "lawyerAssistVarDocumentList": "Hujjatlar ro'yxati",
+  "lawyerAssistVarMeetingTime": "Uchrashuv vaqti",
+  "lawyerAssistVarMeetingPlace": "Uchrashuv joyi",
+  "lawyerAssistVarNextStep": "Keyingi qadam",
+  "lawyerAssistVarContactPhone": "Aloqa telefoni",
+  "lawyerAssistTemplateValues": "Qiymatlar",
+  "lawyerAssistTemplateValuesNote": "Bo'sh qoldirilgani mijoz yoki buyurtma ma'lumotidan olinadi.",
+  "lawyerAssistTemplatePrepare": "Matnni tayyorlash",
+  "lawyerAssistTemplateReady": "Tayyor matn",
+  "lawyerAssistTemplateText": "Shablon matni",
+  "lawyerAssistTemplateEditTitle": "Shablonni tahrirlash",
+  "lawyerAssistTemplateName": "Nomi",
+  "lawyerAssistTemplateNameHint": "Masalan: Hujjatlar uchun eslatma",
+  "lawyerAssistTemplateSection": "Bo'lim",
+  "lawyerAssistTemplateLanguage": "Tili",
+  "lawyerAssistTemplateBody": "Matn",
+  "lawyerAssistTemplateBodyHint": "Hurmatli mijoz, …",
+  "lawyerAssistTemplateInsert": "Qiymat joyini qo'shish",
+  "lawyerAssistTemplateInsertNote": "Matnga «Mijoz ismi» kabi joy qo'shiladi — tayyorlashda u to'ldiriladi.",
+  "lawyerAssistTemplateSaved": "Shablon saqlandi",
+  "lawyerAssistTemplateDelete": "Shablonni o'chirish",
+  "lawyerAssistTemplateDeleteText": "Shablon ro'yxatdan o'chadi. Uni qaytarib bo'lmaydi.",
+  "lawyerAssistTemplateDeleted": "Shablon o'chirildi",
+  "lawyerAssistTemplateErrName": "Nomi 2–120 belgi bo'lsin",
+  "lawyerAssistTemplateErrBody": "Matn 5–2000 belgi bo'lsin",
+  "lawyerAssistTemplateErrVariable": "Noma'lum joy: {names}. Faqat ro'yxatdagilarini qo'shing.",
+  "@lawyerAssistTemplateErrVariable": {
+    "placeholders": {
+      "names": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAssistTemplateErrLimit": "Shablonlar soni 200 taga yetdi. Keraksizini o'chiring.",
+  "lawyerAssistIntakeTitle": "Mijozga savollar",
+  "lawyerAssistIntakeLead": "Vaziyatni yozing. TH AI yetishmayotgan faktlarni topadi va mijozga beriladigan savollarni tartib bilan beradi.",
+  "lawyerAssistIntakeLeadContext": "Mijoz bilan yozishma va buyurtma ma'lumoti hisobga olinadi. Xohlasangiz, vaziyatni qo'shimcha yozing.",
+  "lawyerAssistIntakeCase": "Vaziyat",
+  "lawyerAssistIntakeCaseHint": "Mijoz nima dedi? Qisqacha yozing",
+  "lawyerAssistIntakeArea": "Soha",
+  "lawyerAssistIntakeAreaAuto": "TH AI aniqlasin",
+  "lawyerAssistIntakeStart": "Savollarni olish",
+  "lawyerAssistIntakeCaseShort": "Vaziyatni kamida bir gap bilan yozing",
+  "lawyerAssistIntakeWorking": "TH AI savollarni tayyorlamoqda…",
+  "lawyerAssistIntakeProgress": "Javob berildi: {done} / {total}",
+  "@lawyerAssistIntakeProgress": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistIntakeQuestion": "{n}-savol",
+  "@lawyerAssistIntakeQuestion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistIntakeWhy": "Nega: {why}",
+  "@lawyerAssistIntakeWhy": {
+    "placeholders": {
+      "why": {
+        "type": "String"
+      }
+    }
+  },
+  "lawyerAssistIntakeAnswer": "Mijozning javobi",
+  "lawyerAssistIntakeAnswerHint": "Javobni yozing",
+  "lawyerAssistIntakeAnswerDocs": "Qaysi hujjatlar bor?",
+  "lawyerAssistIntakeAnswerPick": "Tanlang",
+  "lawyerAssistIntakeAnswerDate": "Sanani tanlang",
+  "lawyerAssistIntakeSaveAnswer": "Javobni saqlash",
+  "lawyerAssistIntakeSkip": "Keyingi savol",
+  "lawyerAssistIntakeNoQuestions": "Savollar tugadi",
+  "lawyerAssistIntakeNoQuestionsText": "Xulosani tayyorlang yoki vaziyatga yangi ma'lumot qo'shing.",
+  "lawyerAssistIntakeFacts": "Ma'lum faktlar",
+  "lawyerAssistIntakeMissing": "Yetishmayotgan faktlar",
+  "lawyerAssistIntakeFlags": "Diqqat qiling",
+  "lawyerAssistIntakeDocs": "So'raladigan hujjatlar",
+  "lawyerAssistIntakeSure": "{percent}% ishonch",
+  "@lawyerAssistIntakeSure": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistIntakeSummary": "Xulosa",
+  "lawyerAssistIntakeSummaryWorking": "Xulosa tayyorlanmoqda…",
+  "lawyerAssistIntakeSaveToFolder": "Mijoz papkasiga saqlash",
+  "lawyerAssistIntakeSaved": "Mijoz papkasiga saqlandi",
+  "lawyerAssistIntakeRestart": "Yangi suhbat",
+  "lawyerAssistIntakeTileLead": "Nimani so'rash kerak",
+  "lawyerAssistRecTileLead": "Qo'ng'iroq va uchrashuv matni",
+  "lawyerAssistOrderAction": "Savollar",
+  "lawyerAssistRecTitle": "Yozuv matnlari",
+  "lawyerAssistRecLead": "Qo'ng'iroq va uchrashuv yozuvlari matnga aylantiriladi va mijoz papkasida saqlanadi.",
+  "lawyerAssistRecSearch": "Matndan qidirish",
+  "lawyerAssistRecEmpty": "Yozuvlar yo'q",
+  "lawyerAssistRecEmptyText": "Audio yuklang — matni shu yerda paydo bo'ladi.",
+  "lawyerAssistRecSearchEmpty": "Bu so'z hech bir yozuvda yo'q",
+  "lawyerAssistRecUpload": "Yozuv yuklash",
+  "lawyerAssistRecFilterReady": "Tayyor",
+  "lawyerAssistRecFilterWorking": "Jarayonda",
+  "lawyerAssistRecFilterFailed": "Xato",
+  "lawyerAssistRecFilterOffered": "Taklif",
+  "lawyerAssistRecStatusQueued": "Navbatda",
+  "lawyerAssistRecStatusProcessing": "Matnga aylantirilmoqda",
+  "lawyerAssistRecStatusDone": "Matn tayyor",
+  "lawyerAssistRecStatusFailed": "Matnga aylanmadi",
+  "lawyerAssistRecStatusOffered": "Matnga aylantiraymi?",
+  "lawyerAssistRecStatusConsent": "Rozilik kerak",
+  "lawyerAssistRecStatusAudioDeleted": "Audio o'chirilgan",
+  "lawyerAssistRecFromCall": "Qo'ng'iroq",
+  "lawyerAssistRecFile": "Audio fayl",
+  "lawyerAssistRecPickFile": "Faylni tanlash",
+  "lawyerAssistRecClient": "Mijoz",
+  "lawyerAssistRecClientNone": "Mijozsiz",
+  "lawyerAssistRecName": "Sarlavha",
+  "lawyerAssistRecNameHint": "Masalan: Birinchi uchrashuv",
+  "lawyerAssistRecLanguage": "Suhbat tili",
+  "lawyerAssistRecConsent": "Suhbatdoshdan yozib olishga rozilik olingan",
+  "lawyerAssistRecConsentNote": "Rozilikni belgilang — usiz yozuv matnga aylantirilmaydi.",
+  "lawyerAssistRecUploading": "Yuklanmoqda… {percent}%",
+  "@lawyerAssistRecUploading": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistRecUploaded": "Yozuv yuklandi. Matni tayyor bo'lganda xabar beramiz.",
+  "lawyerAssistRecErrFile": "Audio faylni tanlang",
+  "lawyerAssistRecErrTooLarge": "Fayl 100 MB dan katta",
+  "lawyerAssistRecErrTooLong": "Yozuv 180 daqiqadan uzun",
+  "lawyerAssistRecErrNotAudio": "Faqat audio yoki video fayl yuklanadi",
+  "lawyerAssistRecAccept": "Matnga aylantirish",
+  "lawyerAssistRecConsentGiven": "Rozilik olingan",
+  "lawyerAssistRecConsentAsk": "Suhbatdosh yozib olishga rozi bo'lganini tasdiqlang — keyin matnga aylantiriladi.",
+  "lawyerAssistRecFailedText": "Matnga aylantirib bo'lmadi. Yana bir bor urinib ko'ring.",
+  "lawyerAssistRecWorkingText": "Matn tayyor bo'lganda shu yerda paydo bo'ladi.",
+  "lawyerAssistRecOfferedText": "Qo'ng'iroq yozildi va ikki tomon rozi bo'lgan. Matnga aylantirilsinmi?",
+  "lawyerAssistRecText": "Matn",
+  "lawyerAssistRecTextEmpty": "Matn bo'sh",
+  "lawyerAssistRecEditText": "Matnni tahrirlash",
+  "lawyerAssistRecTextSaved": "Matn saqlandi",
+  "lawyerAssistRecVersions": "Versiyalar",
+  "lawyerAssistRecVersion": "{n}-versiya",
+  "@lawyerAssistRecVersion": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistRecVersionAuto": "Avtomatik",
+  "lawyerAssistRecVersionEdit": "Qo'lda",
+  "lawyerAssistRecVersionImport": "Qo'ng'iroqdan",
+  "lawyerAssistRecConflictTitle": "Matn boshqa joyda o'zgardi",
+  "lawyerAssistRecConflictText": "Bu yozuv matni siz tahrirlayotganda boshqa qurilmada saqlangan.",
+  "lawyerAssistRecConflictReload": "Yangisini ko'rish",
+  "lawyerAssistRecConflictMine": "Menikini saqlash",
+  "lawyerAssistRecSummary": "Xulosa",
+  "lawyerAssistRecSummaryMake": "Xulosa tayyorlash",
+  "lawyerAssistRecSummaryAgain": "Qayta tayyorlash",
+  "lawyerAssistRecSummaryWorking": "Xulosa tayyorlanmoqda…",
+  "lawyerAssistRecActions": "Bajarish kerak",
+  "lawyerAssistRecKeyFacts": "Asosiy faktlar",
+  "lawyerAssistRecRename": "Nomini o'zgartirish",
+  "lawyerAssistRecRetranscribe": "Qayta matnga aylantirish",
+  "lawyerAssistRecDeleteAudio": "Faqat audioni o'chirish",
+  "lawyerAssistRecDeleteAudioText": "Audio o'chadi, matn va xulosa qoladi.",
+  "lawyerAssistRecDeleteAll": "Yozuvni o'chirish",
+  "lawyerAssistRecDeleteAllText": "Audio, matn va xulosa o'chadi. Qaytarib bo'lmaydi.",
+  "lawyerAssistRecDeleted": "Yozuv o'chirildi",
+  "lawyerAssistRecAudioDeleted": "Audio o'chirildi",
+  "lawyerAssistRecRetranscribing": "Qayta matnga aylantirilmoqda",
+  "lawyerAssistRecErrBusy": "Yozuv hozir matnga aylantirilmoqda",
+  "lawyerAssistRecErrNoAudio": "Audio o'chirilgan — qayta aylantirib bo'lmaydi",
+  "lawyerAssistRecErrNoText": "Avval matn tayyor bo'lsin",
+  "lawyerAssistRecErrSummary": "Xulosani hozir tayyorlab bo'lmadi. Birozdan keyin urinib ko'ring.",
+  "lawyerAssistRecMinutes": "{minutes} daq.",
+  "@lawyerAssistRecMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "lawyerAssistRecChars": "{count} belgi",
+  "@lawyerAssistRecChars": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

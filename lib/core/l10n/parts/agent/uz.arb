@@ -1,0 +1,421 @@
+{
+  "agentTitle": "AI yordamchi",
+  "agentHubLead": "Ishlaringizni kuzatadi va muhimini eslatadi. Mijozga ko'rinadigan va boshqa muhim amallarni faqat sizning roziligingiz bilan bajaradi.",
+  "agentVoiceStart": "Ovoz bilan gaplashish",
+  "agentApprovals": "Tasdiqlash kerak",
+  "agentApprovalsNone": "Hozir tasdiqlanadigan amal yo'q",
+  "agentStatus": "Holat",
+  "agentAwaitingPay": "Mijoz to'lovini kutmoqda",
+  "agentAwaitingPayValue": "{count} ta · {amount}",
+  "@agentAwaitingPayValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "agentRatingNow": "Reytingingiz",
+  "agentReminders": "Eslatmalar",
+  "agentAdvice": "Reytingni oshirish",
+  "agentAdviceRisks": "Reytingni tushirishi mumkin",
+  "agentAdviceGain": "+{delta} ball",
+  "@agentAdviceGain": {
+    "placeholders": {
+      "delta": {
+        "type": "String"
+      }
+    }
+  },
+  "agentCalls": "Yordamchi qo'ng'iroqlari",
+  "agentCallsEmpty": "Yordamchi hali qo'ng'iroq qilmagan",
+  "agentSettings": "Sozlamalar",
+  "agentCallsEnabled": "Yordamchi qo'ng'iroq qilsin",
+  "agentCallsEnabledNote": "Yangi buyurtma, tasdiqlash yoki eslatma bo'lsa, ilova orqali qo'ng'iroq qiladi",
+  "agentQuiet": "Jim soatlar",
+  "agentQuietNote": "Bu vaqtda yordamchi qo'ng'iroq qilmaydi, brifing ham kutib turadi",
+  "agentQuietStart": "Boshlanishi",
+  "agentQuietEnd": "Tugashi",
+  "agentTimeRange": "{start} – {end}",
+  "@agentTimeRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBriefing": "Ertalabki brifing",
+  "agentBriefingNote": "Har kuni yangi buyurtmalar, muddatlar, tasdiqlashlar, vazifalar va eslatmalar haqida qisqa xulosa",
+  "agentBriefingTime": "Brifing vaqti",
+  "agentBriefingVoice": "Brifingni ovozda eshittirish",
+  "agentLang": "Yordamchi tili",
+  "agentLangUz": "O'zbekcha",
+  "agentLangRu": "Ruscha",
+  "agentTraining": "AI'ni yaxshilashga yordam berish",
+  "agentTrainingNote": "Ixtiyoriy. Istalgan payt o'chirishingiz mumkin.",
+  "agentTrainingText": "Yoqsangiz, shu kundan boshlab AI yordamchi bilan ish seanslaringiz uni yaxshilash uchun ishlatiladi. Ism, telefon, manzil va hujjat raqamlari avtomatik yashiriladi. Shunday bo'lsa ham, maxfiy ma'lumotni ehtiyot bo'lib yozing. Bu ma'lumot bilan faqat Tezkor Himoya xodimlari ishlaydi va u boshqa mijozlarga berilmaydi. O'chirsangiz, yangi seanslaringiz endi ishlatilmaydi.",
+  "agentTrainingSince": "{date} dan beri yoqilgan",
+  "@agentTrainingSince": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "agentSaved": "Saqlandi",
+  "agentApprovalTitle": "Amalni tasdiqlash",
+  "agentApprovalRiskExternal": "Bu amal mijozga ko'rinadi",
+  "agentApprovalRiskDraft": "Bu amal faqat sizning ma'lumotlaringizni o'zgartiradi",
+  "agentApprovalContent": "Matn",
+  "agentApprovalDetails": "Tafsilotlar",
+  "agentApprovalUntil": "{time} gacha tasdiqlash mumkin",
+  "@agentApprovalUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "agentApprovalExpired": "Tasdiqlash muddati o'tdi",
+  "agentApprove": "Tasdiqlash",
+  "agentReject": "Rad etish",
+  "agentRejectTitle": "Amalni rad etasizmi?",
+  "agentRejectText": "Yordamchi bu amalni bajarmaydi.",
+  "agentApprovalExecuted": "Bajarildi",
+  "agentApprovalRejected": "Rad etildi",
+  "agentApprovalFailed": "Tasdiqlandi, lekin bajarilmadi. Yordamchidan qaytadan so'rang.",
+  "agentApprovalChanged": "Ma'lumot o'zgardi. Yangilangan holatni ko'rib chiqing.",
+  "agentApprovalDecided": "Bu amal allaqachon hal qilingan",
+  "agentActionSaveDraft": "Qoralamani saqlash",
+  "agentActionConfirmDraft": "Hujjat qoralamasini tasdiqlash",
+  "agentActionClientMessage": "Mijozga xabar yuborish",
+  "agentActionTask": "Vazifa yaratish",
+  "agentActionTaskStatus": "Vazifa holatini o'zgartirish",
+  "agentActionReminder": "Eslatma qo'yish",
+  "agentActionOther": "Yordamchi amali",
+  "agentVoiceTitle": "Ovozli yordamchi",
+  "agentVoiceConnecting": "Ulanmoqda",
+  "agentVoiceReconnecting": "Aloqa tiklanmoqda",
+  "agentVoiceListening": "Eshityapman",
+  "agentVoiceThinking": "O'ylayapman",
+  "agentVoiceSpeaking": "Gapiryapman",
+  "agentVoiceAwaiting": "Javobingizni kutyapman",
+  "agentVoiceHint": "Savolingizni ayting. Masalan: «Bugun qanday ishlarim bor?»",
+  "agentVoiceEnd": "Tugatish",
+  "agentVoiceMute": "Ovozsiz",
+  "agentVoiceUnmute": "Ovozni yoqish",
+  "agentVoiceInterrupt": "To'xtatish",
+  "agentVoiceBriefing": "Brifingni eshitish",
+  "agentVoiceMicDenied": "Gaplashish uchun mikrofonga ruxsat bering",
+  "agentVoiceOpenSettings": "Sozlamalarni ochish",
+  "agentVoiceOpenApproval": "Ilovada tasdiqlash",
+  "agentVoiceAppConfirm": "Bu muhim amal. Uni ilovada tasdiqlang.",
+  "agentVoiceOrderConfirm": "Buyurtmani ilovada qabul qiling",
+  "agentVoiceOpenOrder": "Buyurtmani ochish",
+  "agentVoiceClosed": "Suhbat tugadi",
+  "agentVoiceRestart": "Qayta boshlash",
+  "agentVoiceBusy": "Yordamchi hozir band. Birozdan keyin urinib ko'ring.",
+  "agentVoiceAlready": "Boshqa ovozli suhbat hali ochiq. Uni yopib, qayta boshlang.",
+  "agentVoiceCallGone": "Bu qo'ng'iroq endi faol emas",
+  "agentVoiceSummary": "Qo'ng'iroq xulosasi",
+  "agentVoiceYou": "Siz",
+  "agentRingTitle": "AI yordamchi qo'ng'iroq qilmoqda",
+  "agentRingOrder": "Yangi buyurtma",
+  "agentRingApproval": "Tasdiqlash so'rovi",
+  "agentRingReminder": "Eslatma",
+  "agentRingBriefing": "Ertalabki brifing",
+  "agentRingAnswer": "Javob berish",
+  "agentRingDecline": "Rad etish",
+  "agentCallRinging": "Jiringlamoqda",
+  "agentCallAnswered": "Javob berildi",
+  "agentCallCompleted": "Yakunlandi",
+  "agentCallMissed": "Javobsiz",
+  "agentCallDeclined": "Rad etilgan",
+  "agentCallCancelled": "Bekor qilindi",
+  "agentUpdateAction": "Holat xabari",
+  "agentUpdateTitle": "Mijozga holat xabari",
+  "agentUpdateLead": "Xabar buyurtma ma'lumotlaridan tayyorlanadi. Ko'rib chiqing, kerak bo'lsa tahrirlang va yuboring.",
+  "agentUpdateTone": "Ohang",
+  "agentToneNeutral": "Oddiy",
+  "agentToneWarm": "Samimiy",
+  "agentToneFormal": "Rasmiy",
+  "agentToneBrief": "Qisqa",
+  "agentUpdateLanguage": "Xabar tili",
+  "agentUpdateNextStep": "Keyingi qadamni ham yozish",
+  "agentUpdatePrepare": "Xabarni tayyorlash",
+  "agentUpdateText": "Xabar matni",
+  "agentUpdateSend": "Chatga yuborish",
+  "agentUpdateSent": "Xabar chatga yuborildi",
+  "agentUpdateStale": "Buyurtma holati o'zgardi. Xabarni qaytadan tayyorlang.",
+  "agentUpdateNotSent": "Xabar yuborilmadi. Qayta yuborib ko'ring.",
+  "agentUpdateStillSending": "Xabar hali yuborilmoqda. Birozdan keyin chatni tekshiring.",
+  "agentUpdateNoChat": "Mijoz bilan chat hali ochilmagan",
+  "agentUpdateUntil": "Qoralama {time} gacha saqlanadi",
+  "@agentUpdateUntil": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "agentUpdateTooShort": "Kamida 10 ta belgi yozing",
+  "agentEntryPending": "Tasdiqlashingizni kutmoqda: {count}",
+  "@agentEntryPending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentEntryVoice": "Ovozli suhbat",
+  "agentEntryApprovals": "tasdiqlashlar",
+  "agentEntrySettings": "sozlamalar",
+  "agentEntryJoin": "{first} va {last}",
+  "@agentEntryJoin": {
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "agentCopilotTitle": "Advokatga AI yordamchi",
+  "agentCopilotLead": "Advokat suhbat paytida AI yordamchidan maslahat olmoqchi. Ovoz yozilmaydi. Suhbat matni faqat advokatga ko'rinadi. Advokat tasdiqlasa, suhbat xulosasi ish hujjatlariga saqlanadi va unda so'zlaringiz keltirilishi mumkin. Rozi bo'lmasangiz, yordamchi ishlamaydi.",
+  "agentCopilotYes": "Roziman",
+  "agentCopilotNo": "Rozi emasman",
+  "agentCopilotFailed": "Javobingiz yetib bormadi. Qayta urinib ko'ring.",
+  "agentVoiceInterrupted": "Suhbat to'xtatildi. Davom etish uchun qayta boshlang.",
+  "agentVoiceInCall": "Hozir qo'ng'iroq ketmoqda. U tugagach qayta boshlang.",
+  "agentVoiceLost": "Aloqa uzildi. Internetni tekshirib, qayta boshlang.",
+  "agentVoiceMicFailed": "Mikrofon ishlamadi. Qayta urinib ko'ring.",
+  "agentVoiceFailed": "Ulanib bo'lmadi. Birozdan keyin urinib ko'ring.",
+  "agentVoiceOff": "Yordamchi vaqtincha ishlamayapti. Birozdan keyin urinib ko'ring.",
+  "agentVoiceLimit": "Bugungi so'rovlar soni tugadi. Ertaga yana urinib ko'ring.",
+  "agentVoiceMissed": "Eshitmadim. Yana bir bor ayting.",
+  "agentVoiceBriefingLead": "Bugungi ishlar, muddatlar va tasdiqlashlar haqida qisqa xulosa",
+  "agentVoiceMorePending": "Yana {count} ta amal tasdiqlashingizni kutmoqda",
+  "@agentVoiceMorePending": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentVoiceOpenApprovals": "Tasdiqlashlarni ochish",
+  "agentApprovalKind": "Turi",
+  "agentApprovalLinked": "Nimaga tegishli",
+  "agentApprovalNote": "Izoh",
+  "agentApprovalEntityOrder": "Buyurtma",
+  "agentApprovalEntityCase": "Ish",
+  "agentApprovalMessage": "Mijozga yuboriladigan xabar",
+  "agentApprovalMessageUnreadable": "Xabar matnini o'qib bo'lmadi, shuning uchun uni tasdiqlab bo'lmaydi. Qayta urinib ko'ring yoki rad eting.",
+  "agentApprovalMessageChanged": "Xabar matni o'zgargan. Yangi holat xabarini tayyorlang.",
+  "agentApprovalMessageSent": "Bu xabar allaqachon yuborilgan",
+  "agentApprovalFailedStale": "Xabar eskirgan: buyurtma holati o'zgargan.",
+  "agentApprovalFailedContact": "Xabarda telefon raqami yoki havola bor. Bunday xabar yuborilmaydi.",
+  "agentArtifactDraft": "Qoralama",
+  "agentArtifactNote": "Qayd",
+  "agentArtifactPlan": "Ish rejasi",
+  "agentArtifactTimeline": "Voqealar xronologiyasi",
+  "agentArtifactEvidence": "Dalillar xaritasi",
+  "agentArtifactMeeting": "Uchrashuv xulosasi",
+  "agentArtifactReply": "Mijozga javob qoralamasi",
+  "agentArtifactComplaint": "Shikoyat qoralamasi",
+  "agentArtifactDocument": "Hujjat qoralamasi",
+  "agentArtifactHandoff": "Ishni topshirish yozuvi",
+  "agentBriefingVoiceNote": "Brifing yordamchi qo'ng'irog'i bilan keladi",
+  "agentBriefingDelayed": "Jim soatlar tufayli brifing {time} da keladi",
+  "@agentBriefingDelayed": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "agentBriefingNever": "Bu vaqt jim soatlarga to'g'ri keladi, brifing kelmaydi. Boshqa vaqtni tanlang.",
+  "agentBriefingToday": "Bugungi brifing",
+  "agentBriefingListen": "Ovozda eshitish",
+  "agentTrainingOff": "{date} da o'chirilgan",
+  "@agentTrainingOff": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "agentChatHints": "Vazifalar, buyurtmalar yoki muddatlar haqida so'rang\nVazifa yoki muddat haqida so'rang\nYordamchidan so'rang",
+  "agentChatReplyHints": "Javobingizni yozing\nJavobingiz",
+  "agentChatGreeting": "Nimadan boshlaymiz?",
+  "agentChatLead": "Bugungi ishlar, buyurtmalaringiz holati va protsessual muddatlar haqida so'rang.",
+  "agentChatPromptToday": "Bugun nima qilishim kerak?",
+  "agentChatPromptOrders": "Faol buyurtmalarim holati qanday?",
+  "agentChatPromptAppeal": "Qaror 2-dekabrda chiqqan bo'lsa, apellyatsiya muddati qachon tugaydi?",
+  "agentChatThinking": "Javob tayyorlanmoqda…",
+  "agentChatElapsed": "O'tgan vaqt",
+  "agentChatStop": "To'xtatish",
+  "agentChatStopped": "To'xtatildi.",
+  "agentChatTimeout": "Javob kelmadi. Qayta urinib ko'ring.",
+  "agentChatRate": "Savollar juda tez yuborildi. Birozdan keyin urinib ko'ring.",
+  "agentChatFailed": "Yordamchi so'rovni bajara olmadi. Qayta urinib ko'ring.",
+  "agentChatRunLimit": "Yordamchi javobni oxirigacha tayyorlay olmadi. Savolni qisqaroq qilib qayta bering.",
+  "agentChatApproval": "Bu amal tasdig'ingizni kutmoqda. Tasdiqlaganingizdan keyin yordamchi davom etadi.",
+  "agentChatApprovalOpen": "Tasdiqlashni ko'rish",
+  "agentChatQuestion": "Yordamchi aniqlashtirish so'rayapti.",
+  "agentChatAnswerBelow": "Javobingizni pastda yozing.",
+  "agentChatClientWait": "Yordamchi mijoz javobini kutmoqda.",
+  "agentChatPending": "Javob hali tayyorlanmoqda.",
+  "agentChatCheck": "Tekshirish",
+  "agentChatOpenItems": "Ochiq masalalar",
+  "agentChatNew": "Yangi suhbat",
+  "agentEntryTalk": "matnli va ovozli suhbat",
+  "agentEntryChat": "Matnli suhbat",
+  "agentWindowOpen": "AI yordamchini ochish",
+  "agentWindowClose": "Yig'ish",
+  "agentWindowReady": "Tayyor",
+  "agentWindowActing": "Ekranni ochyapman…",
+  "agentWindowGreeting": "Qaysi oynani ochib beray?",
+  "agentWindowLead": "Buyurtma, mijoz, fayl yoki vazifani ayting yoki yozing. Ochib, kerakli joyini ko'rsataman.",
+  "agentWindowHints": "Ayting yoki yozing: nimani ochib beray?\nNimani ochib beray?\nSo'rang",
+  "agentWindowPromptOrders": "Bugun tushgan buyurtmalarni ko'rsat",
+  "agentWindowPromptPlan": "Bugungi rejamni ko'rsat",
+  "agentWindowPromptTask": "Yangi vazifa qo'shishga yordam ber",
+  "agentWindowKeyboard": "Yozib so'rash",
+  "agentWindowVoiceLead": "Gapiring, ochib beraman",
+  "agentWindowVoiceHint": "Masalan: «Bugungi buyurtmalarni ko'rsat»",
+  "agentCardOpen": "Ochish",
+  "agentCardOrderNew": "Yangi",
+  "agentCardOrderActive": "Jarayonda",
+  "agentCardOrderDone": "Yakunlangan",
+  "agentCardOrderCancelled": "Bekor qilingan",
+  "agentCardPaid": "To'langan",
+  "agentCardUnpaid": "To'lanmagan",
+  "agentCardPayPending": "To'lov kutilmoqda",
+  "agentCardActiveOrders": "{count} ta faol buyurtma",
+  "@agentCardActiveOrders": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "agentCardNoActive": "Faol buyurtma yo'q",
+  "agentCardDue": "Muddat: {date}",
+  "@agentCardDue": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "agentCardPriorityLow": "Past",
+  "agentCardPriorityNormal": "O'rta",
+  "agentCardPriorityHigh": "Yuqori",
+  "agentCardPriorityUrgent": "Shoshilinch",
+  "agentCardTaskDone": "Bajarilgan",
+  "agentResultsTitle": "Topilganlar",
+  "agentResultsShown": "{total} tadan {shown} tasi",
+  "@agentResultsShown": {
+    "placeholders": {
+      "shown": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "agentResultsTasks": "Vazifalar",
+  "agentResultsEvents": "Kalendar",
+  "agentResultsOrders": "Buyurtmalar",
+  "agentResultsFiles": "Fayllar",
+  "agentResultsClients": "Mijozlar",
+  "agentUiNotFound": "Ekranda topilmadi",
+  "agentUiNoteScreen": "Bu oynani ochib bo'lmadi. Natija shu yerda.",
+  "agentUiNoteTarget": "Ekranda topilmadi. Natija shu yerda.",
+  "agentUiNoteForm": "Formani ochib bo'lmadi.",
+  "agentPrefillBanner": "Agent tayyorladi, tekshirib saqlang",
+  "agentPrefillSend": "Agent xabar tayyorladi, tekshirib yuboring",
+  "agentPrefillPickChat": "Agent xabar tayyorladi. Suhbatni tanlang, matn yozish maydoniga tushadi.",
+  "agentTourNext": "Keyingisi",
+  "agentTourBack": "Orqaga",
+  "agentTourDone": "Tushunarli",
+  "agentTourClose": "Yopish",
+  "agentTourStep": "{index} / {total}",
+  "@agentTourStep": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "agentPeekOpen": "Javobni ochish",
+  "agentFilterToday": "Bugun",
+  "agentFilterYesterday": "Kecha",
+  "agentFilterTomorrow": "Ertaga",
+  "agentFilterThisWeek": "Shu hafta",
+  "agentFilterLastWeek": "O'tgan hafta",
+  "agentFilterNextWeek": "Keyingi hafta",
+  "agentFilterThisMonth": "Shu oy",
+  "agentFilterLastMonth": "O'tgan oy",
+  "agentFilterMonthToDate": "Oy boshidan",
+  "agentFilterRange": "{from} – {to}",
+  "@agentFilterRange": {
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      }
+    }
+  },
+  "agentFilterRemove": "Filtrni olib tashlash",
+  "agentFileTypePdf": "PDF",
+  "agentFileTypeDoc": "Matnli hujjatlar",
+  "agentFileTypeSheet": "Jadvallar",
+  "agentFileTypeImage": "Rasmlar",
+  "agentFileTypeAudio": "Audio",
+  "agentFileTypeVideo": "Video",
+  "agentFileTypeArchive": "Arxivlar",
+  "agentFileTypeOther": "Boshqa fayllar",
+  "agentFilterClient": "Mijoz",
+  "agentDocPage": "AI yordamchi ko'rsatgan joy: {page}-sahifa",
+  "@agentDocPage": {
+    "placeholders": {
+      "page": {
+        "type": "int"
+      }
+    }
+  },
+  "agentFilterEmpty": "Filtrga mos hech narsa topilmadi",
+  "agentFilterEmptyText": "Filtrni olib tashlasangiz, hammasi ko'rinadi.",
+  "agentFilterShowAll": "Hammasini ko'rsatish",
+  "agentFilterDue": "Muddat: {range}",
+  "@agentFilterDue": {
+    "placeholders": {
+      "range": {
+        "type": "String"
+      }
+    }
+  },
+  "agentTalkGreeting": "Qanday yordam beray?",
+  "agentTalkLead": "Masalan: «Bugungi buyurtmalarni och»",
+  "agentTalkHint": "Bosib turib gapiring",
+  "agentTalkListening": "Gapiring…",
+  "agentTalkRelease": "Qo'yib yuborsangiz, bajaraman",
+  "agentTalkFinishing": "Tushunyapman…",
+  "agentTalkBusy": "Bajaryapman…",
+  "agentTalkNotHeard": "Eshitilmadi. Bosib turib yana ayting.",
+  "agentTalkHold": "Tugmani qo'yib yubormasdan gapiring.",
+  "agentTalkButton": "Bosib turib gapirish"
+}
